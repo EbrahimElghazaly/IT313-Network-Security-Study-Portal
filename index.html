@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="IT313 Network Security premium study portal: 48 explained questions, 15 MCQs, and 15 written-response assessments.">
+<title>IT313 | Network Security — Academic Study Portal</title>
+<style>
+:root{--navy:#101d35;--navy2:#172b4d;--gold:#d8ad55;--ink:#182338;--muted:#64748b;--paper:#f4f7fb;--line:#e1e8f0;--white:#fff;--green:#16866b;--blue:#2866b2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.9}
+.hero{background:radial-gradient(circle at 15% 20%,#29466e 0,transparent 32%),linear-gradient(135deg,var(--navy),#203b62);color:white;padding:54px 22px 42px;border-bottom:5px solid var(--gold)}
+.wrap{max-width:1120px;margin:auto}.eyebrow{color:#f0ca7b;font-size:13px;font-weight:bold;letter-spacing:1.5px}.hero h1{font-size:clamp(27px,5vw,44px);line-height:1.35;margin:10px 0}.hero p{color:#dce6f4;max-width:760px;margin:8px 0 22px}.meta{display:flex;gap:10px;flex-wrap:wrap}.pill{border:1px solid #ffffff38;background:#ffffff12;padding:6px 13px;border-radius:30px;font-size:13px}
+.toolbar{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 18px}.tools{max-width:1120px;margin:auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.search{flex:1;min-width:210px;padding:11px 14px;border:1px solid var(--line);border-radius:11px;font:inherit;outline:none}.search:focus{border-color:var(--blue)}button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:10px 14px;background:var(--navy2);color:white}button.secondary{background:#e9eef6;color:var(--navy)}
+main{max-width:1120px;margin:28px auto;padding:0 18px}.intro{background:white;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:24px}.intro strong{color:var(--navy)}.part{margin:30px 0}.part-head{display:flex;align-items:center;gap:12px;margin:0 0 14px;color:var(--navy);font-size:22px}.part-head:before{content:"";width:5px;height:29px;background:var(--gold);border-radius:5px}
+.qcard{background:white;border:1px solid var(--line);border-radius:15px;margin:12px 0;overflow:hidden;box-shadow:0 4px 14px #10223b08}.qcard[hidden]{display:none}.qtop{padding:16px 19px;display:flex;gap:12px;align-items:flex-start;cursor:pointer}.num{flex:none;background:#edf2f8;color:var(--navy);font-weight:bold;border-radius:9px;padding:2px 10px;direction:ltr}.qtitle{font-weight:bold;flex:1;line-height:1.7}.arrow{color:var(--muted);font-size:20px;transition:.2s}.qcard.open .arrow{transform:rotate(180deg)}.body{display:none;border-top:1px solid var(--line);padding:18px 20px 22px}.qcard.open .body{display:block}.english{direction:ltr;text-align:left;background:#f5f7fa;border-right:4px solid var(--blue);padding:13px 15px;border-radius:9px;margin-bottom:15px;font-family:Arial,sans-serif;line-height:1.65}.answer{background:#edf8f4;border-right:4px solid var(--green);padding:13px 15px;border-radius:9px;margin:12px 0}.explain{padding:4px 2px}.explain h4{margin:15px 0 5px;color:var(--navy);font-size:16px}.explain p{margin:6px 0}.steps{padding-right:22px;margin:8px 0}.steps li{padding:3px 0}.formula{direction:ltr;text-align:center;background:#101d35;color:#fff;padding:11px;border-radius:9px;margin:10px 0;font-family:Consolas,monospace;font-size:15px;overflow-x:auto}.note{background:#fff8e9;border:1px solid #f2dfb8;border-radius:9px;padding:10px 13px;margin-top:12px}.tag{display:inline-block;background:#eaf0f8;color:#31547d;padding:2px 8px;border-radius:20px;font-size:12px;margin:2px}.footer{text-align:center;color:var(--muted);padding:35px 15px 55px}.empty{display:none;text-align:center;padding:25px;color:var(--muted)}
+@media(max-width:600px){.hero{padding:38px 18px}.qtop{padding:13px}.body{padding:14px}.part-head{font-size:19px}.toolbar{padding:9px}}
+@media print{.toolbar{display:none}.qcard .body{display:block!important}.qcard{break-inside:avoid;box-shadow:none}.hero{background:#fff!important;color:#111;border-bottom:2px solid #999;padding:20px}.hero p{color:#333}.eyebrow{color:#555}body{background:white}.part{break-before:auto}}
+
+/* Enhanced learning platform */
+:root{--gold2:#f3d38f;--surface:#fff;--soft:#f7f9fc;--red:#b83d4b}
+.hero{padding-top:42px;padding-bottom:35px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-link{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:#14223a;background:var(--gold2);padding:11px 17px;border-radius:11px;font-weight:800;box-shadow:0 5px 18px #0002}
+.hero-link.secondary-link{background:#ffffff14;color:#fff;border:1px solid #ffffff48;box-shadow:none}
+.mainnav{position:sticky;top:0;z-index:10;background:#fffffff2;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 16px}
+.navinner{max-width:1120px;margin:auto;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.navinner a{color:var(--navy);text-decoration:none;font-weight:800;font-size:13px;padding:8px 12px;border-radius:9px;background:#eef2f8}
+.navinner a:hover{background:#e1e9f4}
+.section-shell{margin:34px 0;background:#fff;border:1px solid var(--line);border-radius:19px;padding:clamp(17px,3vw,28px);box-shadow:0 8px 28px #10223b08;scroll-margin-top:90px}
+.section-kicker{font-size:12px;font-weight:900;color:#a5792c;letter-spacing:1px}
+.section-title{margin:4px 0 7px;color:var(--navy);font-size:clamp(23px,3vw,30px)}
+.section-desc{color:var(--muted);margin:0 0 20px;max-width:850px}
+.solve-panel{margin-top:20px;border:1px solid #dce5ef;border-radius:14px;overflow:hidden;background:#fbfcfe}
+.solve-head{padding:13px 16px;background:#eaf0f8;color:#132743;font-weight:900;display:flex;align-items:center;gap:9px}
+.solve-content{padding:16px}
+.solve-step{display:grid;grid-template-columns:38px 1fr;gap:11px;margin:12px 0;align-items:start}
+.solve-step .step-no{background:#172b4d;color:white;border-radius:10px;text-align:center;font-weight:900;padding:4px 0;direction:ltr}
+.solve-step .step-text{padding:2px 0}
+.solve-table{width:100%;border-collapse:collapse;margin:12px 0;background:white;font-size:14px}
+.solve-table th,.solve-table td{border:1px solid #dce4ee;padding:9px;text-align:center}
+.solve-table th{background:#edf2f8;color:#1b3456}
+.solve-table td.ltr{direction:ltr;font-family:Consolas,monospace}
+.solve-final{margin-top:14px;background:#e9f7f1;border-right:4px solid #16866b;padding:12px 15px;border-radius:9px;font-weight:800}
+.solve-warning{margin-top:12px;background:#fff7e7;border:1px solid #f1dfb8;padding:11px 14px;border-radius:10px}
+.quiz-intro{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.stat{background:#f0f4f9;border:1px solid #e1e8f0;border-radius:10px;padding:8px 12px;font-size:13px;color:#29415f}
+.mc-card,.essay-card{border:1px solid var(--line);border-radius:14px;padding:17px;margin:13px 0;background:#fff}
+.mc-title,.essay-title{font-weight:900;color:#192c49;margin-bottom:12px}
+.mc-option{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;margin:7px 0;border:1px solid #e3e9f1;border-radius:10px;cursor:pointer;transition:.15s}
+.mc-option:hover{background:#f6f8fb;border-color:#b8c8dc}
+.mc-option input{margin-top:7px;accent-color:#1c4778}
+.mc-option.correct{background:#ebf8f2;border-color:#70c29e}
+.mc-option.wrong{background:#fff0f1;border-color:#e8a0a7}
+.mc-feedback,.essay-feedback{display:none;margin-top:13px;padding:12px 14px;border-radius:10px;background:#f1f5fa;border-right:4px solid #59799f}
+.mc-feedback.show,.essay-feedback.show{display:block}
+.feedback-good{background:#eaf8f1;border-right-color:#16866b}
+.feedback-bad{background:#fff0f1;border-right-color:#b83d4b}
+.feedback-partial{background:#fff8e8;border-right-color:#c28c2b}
+.quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn-primary{background:#172b4d;color:white;padding:12px 18px;font-weight:800}
+.btn-gold{background:#d9b15e;color:#16233a;padding:12px 18px;font-weight:900}
+.btn-light{background:#eaf0f7;color:#19314f;padding:12px 18px;font-weight:800}
+.result-box{display:none;padding:18px;border-radius:13px;margin:16px 0;background:#edf3fa;border:1px solid #dce5f0}
+.result-box.show{display:block}
+.result-score{font-size:29px;font-weight:1000;color:#172b4d;direction:ltr;display:inline-block}
+.essay-card textarea{width:100%;min-height:128px;resize:vertical;border:1px solid #d5deea;border-radius:10px;padding:12px;font:inherit;line-height:1.8;outline:none;background:#fcfdff}
+.essay-card textarea:focus{border-color:#4d7daf;box-shadow:0 0 0 3px #4d7daf18}
+.rubric-list{padding-right:20px;margin:8px 0}.rubric-list li{margin:4px 0}
+.rubric-list .hit{color:#137454}.rubric-list .miss{color:#b83d4b}
+.progress-track{height:9px;background:#e5ebf3;border-radius:20px;overflow:hidden;margin:10px 0}
+.progress-fill{height:100%;width:0;background:#16866b;border-radius:20px;transition:width .25s}
+.footer{background:#101d35;color:#dce5f2;margin-top:48px;padding:36px 18px 30px}
+.footer-brand{display:flex;align-items:center;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:12px}
+.footer-logo{width:78px;height:78px;flex:none}
+.footer-name{font-size:22px;color:#f2d18b;font-weight:900}
+.footer-caption{font-size:12px;color:#bdc9da}
+.footer a{color:#f2d18b}
+@media(max-width:620px){.navinner{gap:6px}.navinner a{font-size:12px;padding:7px 9px}.solve-table{font-size:12px}.solve-table th,.solve-table td{padding:6px 4px}.solve-step{grid-template-columns:31px 1fr}.footer-name{font-size:19px}}
+@media print{.mainnav,.hero-actions,.toolbar,.quiz-section{display:none!important}.solve-panel{break-inside:avoid}.footer{background:#fff;color:#111}.footer-name{color:#111}}
+
+
+/* ===== Premium V3 visual system ===== */
+:root{--ink:#17243a;--muted:#68778e;--paper:#f3f6fb;--navy:#101c33;--navy2:#172c4b;--gold:#d8ad55;--gold2:#f3d38f;--line:#e2e8f1;--green:#198568;--blue:#4275b7;--shadow:0 16px 45px rgba(18,35,60,.08)}
+html{scroll-padding-top:100px}body{background:linear-gradient(180deg,#f7f9fc 0,#eef2f8 100%);color:var(--ink);font-family:Inter,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.85;overflow-x:hidden}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:76px 24px 66px;border:0;background:radial-gradient(ellipse at 78% 20%,rgba(216,173,85,.17),transparent 28%),radial-gradient(ellipse at 10% 90%,rgba(75,130,190,.24),transparent 34%),linear-gradient(128deg,#0a1427 0%,#142743 48%,#203d60 100%)}
+.hero:before,.hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.10);border-radius:50%;pointer-events:none;animation:orbit 22s linear infinite}
+.hero:before{width:540px;height:540px;right:-130px;top:-300px;box-shadow:0 0 0 34px rgba(255,255,255,.018),0 0 0 75px rgba(255,255,255,.014)}
+.hero:after{width:360px;height:360px;left:-180px;bottom:-250px;animation-direction:reverse}
+.hero .wrap{max-width:1180px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:7px 12px;border:1px solid rgba(243,211,143,.28);border-radius:30px;background:rgba(255,255,255,.06);color:#f5d99f;font-size:11px;letter-spacing:1.6px}
+.hero h1{font-size:clamp(34px,5.5vw,58px);letter-spacing:-1.8px;margin:20px 0 5px;font-weight:900;color:#fff}
+.hero h2{font-size:clamp(17px,2.2vw,23px)!important;color:#f0d49b!important;font-weight:600!important;letter-spacing:.1px}
+.hero p{font-size:15px;color:#d5dfed;max-width:740px;margin-top:18px}
+.meta{gap:9px;margin-top:21px}.pill{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#e9eff8;padding:7px 13px;font-size:12px}
+.hero-actions{margin-top:29px;gap:11px}.hero-link{border-radius:12px;padding:12px 18px;font-size:13px;transition:transform .25s,box-shadow .25s,background .25s}.hero-link:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0003}.hero-link.secondary-link:hover{background:#ffffff25}
+.mainnav{top:0;background:rgba(255,255,255,.88);border-bottom:1px solid rgba(210,220,233,.85);box-shadow:0 5px 25px rgba(20,40,70,.04);backdrop-filter:blur(18px);padding:11px 18px}
+.navinner{max-width:1180px;gap:8px}.navinner a{background:transparent;border:1px solid transparent;color:#52627a;padding:9px 13px;border-radius:10px;font-size:12px;transition:all .22s}.navinner a:hover,.navinner a.active{background:#edf2f8;color:#142b4b;border-color:#dce5f0;transform:translateY(-1px)}
+.toolbar{top:60px;background:rgba(248,250,253,.88);border-bottom:1px solid #e0e7f0;backdrop-filter:blur(16px);padding:10px 18px}.tools{max-width:1180px}.search{border-radius:12px;background:#fff;border-color:#dce4ef;font-size:13px;padding:11px 14px}.toolbar button{border-radius:11px;font-size:12px;font-weight:800;padding:10px 14px;transition:transform .2s,background .2s}.toolbar button:hover{transform:translateY(-2px)}
+main{max-width:1180px;margin:34px auto 70px;padding:0 22px}.intro,.section-shell{border:1px solid #e3e9f2;border-radius:22px;background:rgba(255,255,255,.94);box-shadow:var(--shadow)}.intro{padding:24px 26px;font-size:14px;line-height:2}.intro strong{color:#142b4b}.section-shell{padding:clamp(20px,3vw,34px);margin:36px 0;scroll-margin-top:120px}.section-kicker{display:inline-flex;background:#f5f0e5;border:1px solid #eee2c6;padding:5px 10px;border-radius:30px;color:#9b742e;font-size:10px;letter-spacing:1.5px}.section-title{font-size:clamp(24px,3vw,33px);font-weight:900;letter-spacing:-.5px;margin:12px 0 8px;color:#132944}.section-desc{font-size:14px;color:#68778d;line-height:1.8}
+.part{margin:30px 0 42px;scroll-margin-top:120px}.part-head{font-size:20px;display:flex;align-items:center;gap:12px;margin:0 0 17px;color:#152b49}.part-head:before{width:5px;height:26px;border-radius:9px;background:linear-gradient(180deg,#e3c176,#bd8f3c)}
+.qcard{border:1px solid #e1e8f1;border-radius:16px;margin:11px 0;background:#fff;box-shadow:0 5px 18px rgba(20,40,70,.035);transition:transform .25s,box-shadow .25s,border-color .25s}.qcard:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(20,40,70,.075);border-color:#cdd9e8}.qtop{padding:17px 20px;align-items:center;gap:14px}.num{min-width:47px;text-align:center;border:1px solid #e2e8f1;background:#f1f5fa;border-radius:10px;color:#243e60;font-family:Inter,Arial,sans-serif;font-size:12px}.qtitle{font-size:14px;line-height:1.7;color:#253751}.arrow{display:grid;place-items:center;width:28px;height:28px;background:#f4f6fa;border-radius:9px;font-size:17px;transition:transform .25s,background .25s}.qcard.open .arrow{background:#eaf0f8}.body{padding:22px 24px 25px;border-top:1px solid #edf1f6;animation:expandIn .28s ease both}.english{border-right:0;border-left:4px solid #4c78ad;background:#f4f7fb;border-radius:12px;padding:15px 18px;font-size:14px}.answer{border-right:0;border-left:4px solid #299574;background:#eff8f4;border-radius:12px;padding:14px 17px;font-size:13px}.explain{font-size:14px;line-height:1.95}.explain h4{font-size:15px;margin:19px 0 7px;color:#173454}.formula{background:linear-gradient(135deg,#101d34,#1b3455);border:1px solid #2a456b;border-radius:12px;padding:15px;color:#fff;font-size:14px;box-shadow:inset 0 1px 0 #ffffff0d}.note,.solve-warning{border:1px solid #f0dfbb;background:#fff9ed;border-radius:12px;padding:13px 16px;font-size:13px}.solve-panel{border:1px solid #dce5ef;border-radius:17px;box-shadow:0 8px 24px rgba(17,40,70,.055);margin-top:22px}.solve-head{padding:15px 18px;background:linear-gradient(90deg,#e9eff7,#f6f8fb);font-size:14px;color:#173454;border-bottom:1px solid #dbe4ef}.solve-content{padding:19px}.solve-step{grid-template-columns:34px 1fr;gap:13px;margin:15px 0}.solve-step .step-no{border-radius:50%;width:30px;height:30px;padding:1px;background:#193658;color:#f5d99f;box-shadow:0 0 0 5px #edf2f8}.solve-table{border-radius:12px;overflow:hidden;font-size:13px}.solve-table th{background:#e9eff6}.solve-final{border-right:0;border-left:4px solid #1a9471;background:#edf8f3;border-radius:12px;padding:15px 17px}.solve-warning{margin-top:16px}
+/* English assessment layouts */
+#mc-quiz,#essay-quiz{direction:ltr;text-align:left;font-family:Inter,"Segoe UI",Arial,sans-serif}
+#mc-quiz .section-title,#essay-quiz .section-title{color:#142a47}#mc-quiz .section-desc,#essay-quiz .section-desc{max-width:850px}
+#mc-quiz .quiz-intro{gap:8px}.stat{border-radius:30px;padding:7px 12px;background:#f5f7fa;color:#455a75;font-size:11px;font-weight:700}
+.assessment-progress{max-width:470px;margin:18px 0 23px}.assessment-progress-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#6e7d92;margin-bottom:6px}.assessment-progress-top strong{color:#203956}.assessment-progress .progress-track{height:7px;margin:0}
+.mc-card,.essay-card{border:1px solid #e2e8f0;border-radius:16px;padding:19px 20px;margin:15px 0;background:#fff;box-shadow:0 5px 17px rgba(15,35,60,.035);transition:transform .22s,box-shadow .22s,border-color .22s}.mc-card:hover,.essay-card:hover{border-color:#cbd8e8;box-shadow:0 10px 25px rgba(15,35,60,.065)}
+.mc-title,.essay-title{font-size:15px;line-height:1.65;color:#203751;display:flex;flex-direction:column;gap:6px;margin-bottom:14px}.question-index{display:block;color:#a17a37;font-size:9px;letter-spacing:1.5px;font-weight:900}
+.mc-option{align-items:center;border-radius:11px;padding:11px 13px;margin:8px 0;color:#43546c;font-size:13px;line-height:1.6;transition:all .18s}.mc-option:hover{background:#f5f8fc;border-color:#c8d6e7;transform:translateX(3px)}.mc-option input{width:16px;height:16px;accent-color:#234f80;margin:0 2px 0 0}.mc-option.correct{background:#edf8f3;border-color:#78bda2;color:#176a50}.mc-option.wrong{background:#fff1f2;border-color:#e4a0a6;color:#983843}
+.mc-feedback,.essay-feedback{border:1px solid #e0e8f1;border-left:4px solid #59799f;border-right:1px solid #e0e8f1;border-radius:12px;padding:14px 16px;color:#30445e;font-size:12px;line-height:1.85;animation:fadeUp .28s ease both}.feedback-good{background:#eef8f3;border-left-color:#1b9470}.feedback-bad{background:#fff2f3;border-left-color:#be5360}.feedback-partial{background:#fff8e9;border-left-color:#c18d31}
+.quiz-actions{gap:10px}.btn-primary,.btn-gold,.btn-light{border-radius:11px;padding:12px 17px;font-size:12px;font-weight:850;transition:transform .2s,box-shadow .2s,filter .2s}.btn-primary:hover,.btn-gold:hover,.btn-light:hover{transform:translateY(-2px);box-shadow:0 8px 18px #142b4918;filter:brightness(1.02)}.btn-gold{background:linear-gradient(135deg,#e8c982,#d7ad55);color:#18283e}.btn-primary{background:linear-gradient(135deg,#1d3b60,#132944)}.btn-light{background:#edf2f7;color:#2a405d;border:1px solid #dce4ee}
+.result-box{border-radius:16px;padding:20px;border:1px solid #dce5ef;background:linear-gradient(135deg,#f4f7fb,#fff)}.result-heading{font-size:12px;text-transform:uppercase;letter-spacing:1.4px;color:#718197;font-weight:900}.result-score{font-size:43px;font-weight:950;letter-spacing:-1px;color:#173354}.result-score small{font-size:17px;color:#8794a6}.progress-fill{background:linear-gradient(90deg,#4c9d86,#d3b267);border-radius:20px}.essay-card textarea{min-height:150px;border-radius:12px;padding:14px 16px;border:1px solid #dbe4ee;background:#fbfcfe;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:13px;text-align:left;line-height:1.75;transition:border .2s,box-shadow .2s}.essay-card textarea:focus{border-color:#7394bc;box-shadow:0 0 0 4px rgba(78,119,170,.11)}.rubric-list{padding-left:20px;padding-right:0}.rubric-list li{margin:6px 0}.rubric-list .hit{color:#147451}.rubric-list .miss{color:#a33d48}
+.footer{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0,rgba(63,105,153,.25),transparent 48%),linear-gradient(140deg,#0b1629,#152b49);border-top:3px solid #cba657;padding:48px 20px 34px;margin-top:65px;text-align:center}.footer:before{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff0c;border-radius:50%;top:-420px;left:calc(50% - 250px);box-shadow:0 0 0 32px #ffffff08,0 0 0 68px #ffffff05}.footer-brand{position:relative;gap:17px}.footer-logo{width:88px;height:88px;filter:drop-shadow(0 7px 16px #0005);animation:logoFloat 4s ease-in-out infinite}.footer-name{font-size:clamp(18px,3vw,23px);letter-spacing:.1px}.footer-caption{letter-spacing:1.7px;margin-top:3px}.footer a{display:inline-flex;margin-top:12px;padding:8px 14px;border:1px solid #d8ad5555;border-radius:30px;text-decoration:none;font-size:12px;transition:all .2s}.footer a:hover{background:#d8ad55;color:#14243b;transform:translateY(-2px)}
+/* motion */
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes logoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}@keyframes expandIn{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:translateY(0)}}
+.reveal-ready .reveal-on-scroll{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.75,.25,1)}.reveal-ready .reveal-on-scroll.is-visible{opacity:1;transform:translateY(0)}
+#page-progress{position:fixed;top:0;left:0;width:0;height:3px;background:linear-gradient(90deg,#d8ad55,#f3d38f);z-index:1000;box-shadow:0 0 10px #d8ad5577}
+#back-to-top{position:fixed;bottom:22px;right:22px;z-index:30;width:44px;height:44px;border-radius:14px;background:#142b49;color:#fff;box-shadow:0 9px 24px #10223b33;opacity:0;pointer-events:none;transform:translateY(12px);transition:all .25s;font-size:17px}#back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+@media(max-width:700px){.hero{padding:52px 19px 45px}.hero h1{letter-spacing:-1px}.mainnav{overflow-x:auto}.navinner{flex-wrap:nowrap;width:max-content}.navinner a{white-space:nowrap}.toolbar{top:54px}.tools{gap:7px}.toolbar button{padding:9px 10px}main{padding:0 13px}.intro{padding:18px}.section-shell{border-radius:17px;padding:18px 14px}.qtop{padding:14px 13px}.body{padding:16px 13px}.solve-content{padding:13px}.mc-card,.essay-card{padding:15px 13px}.mc-option{padding:10px}.footer-brand{flex-direction:column}.footer-logo{width:76px;height:76px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-ready .reveal-on-scroll{opacity:1;transform:none}}
+@media print{.hero{background:#fff!important;color:#111}.hero p{color:#333}.mainnav,.hero-actions,#page-progress,#back-to-top{display:none!important}.section-shell,.qcard,.solve-panel{box-shadow:none;break-inside:avoid}}
+
+
+/* ================= V4 · REFINED RESPONSIVE DESIGN SYSTEM ================= */
+:root{--v4-ink:#142238;--v4-muted:#6c7b90;--v4-line:#e4eaf2;--v4-navy:#0b1729;--v4-navy2:#142b47;--v4-gold:#d6b36a;--v4-gold-bright:#f1dba8;--v4-paper:#f3f6fa;--v4-shadow:0 22px 60px rgba(16,35,61,.075)}
+html{scroll-behavior:smooth;scroll-padding-top:88px}body{background:linear-gradient(180deg,#f7f9fc 0,#f0f3f8 46%,#f7f9fc 100%);color:var(--v4-ink);font-family:Inter,"Segoe UI",Tahoma,Arial,sans-serif;font-size:15px;line-height:1.75}a,button,input,textarea{font:inherit}button{cursor:pointer}*{min-width:0}main{max-width:1240px;margin:0 auto;padding:34px clamp(14px,3vw,30px) 76px}
+.hero{padding:28px 24px 34px;min-height:520px;background:radial-gradient(ellipse at 72% 18%,rgba(214,179,106,.18),transparent 28%),radial-gradient(ellipse at 5% 95%,rgba(77,129,185,.2),transparent 31%),linear-gradient(122deg,#081326 0%,#10233e 55%,#1c3a5a 100%);border-bottom:1px solid rgba(238,211,155,.35)}.hero .wrap{max-width:1180px}.hero-topline{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:4px 0 33px;border-bottom:1px solid rgba(255,255,255,.12)}.brand-lockup{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}.brand-symbol{width:42px;height:42px;border:1px solid rgba(241,219,168,.65);border-radius:13px;display:grid;place-items:center;color:#f1dba8;font-size:13px;font-weight:950;letter-spacing:1px;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.02));box-shadow:inset 0 1px 0 #ffffff20}.brand-lockup b{display:block;font-size:11px;letter-spacing:1.8px}.brand-lockup small{display:block;color:#9eafc4;font-size:9px;letter-spacing:1.2px;margin-top:2px}.semester-chip{border:1px solid rgba(255,255,255,.16);border-radius:30px;padding:8px 13px;color:#d6dfeb;font-size:10px;letter-spacing:1.2px;white-space:nowrap}.semester-chip i,.eyebrow-dot{display:inline-block;width:6px;height:6px;background:#d6b36a;border-radius:50%;margin-right:6px;box-shadow:0 0 0 4px rgba(214,179,106,.13)}.hero-layout{direction:ltr;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(290px,.75fr);gap:clamp(25px,5vw,75px);align-items:center;padding:43px 0 34px}.hero-copy{direction:ltr;text-align:left}.hero-console{direction:ltr;text-align:left}.hero-bottomline{direction:ltr}.hero-copy{max-width:690px}.eyebrow{font-family:Inter,Arial,sans-serif;background:rgba(255,255,255,.055);border-color:rgba(241,219,168,.2);padding:8px 12px;font-size:9px;letter-spacing:1.55px}.hero h1{font-size:clamp(42px,6.3vw,76px);font-weight:950;line-height:1.03;letter-spacing:-2.6px;margin:20px 0 12px}.hero h1 em{font-style:normal;color:var(--v4-gold-bright)}.hero h2{margin:0!important;color:#dce6f2!important;font-size:clamp(16px,2vw,21px)!important;font-weight:600!important}.hero p{font-size:14px;line-height:1.95;max-width:640px;color:#aebed1;margin:16px 0 0}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.hero-link{display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:12px 16px;border-radius:11px;background:linear-gradient(135deg,#f0dba8,#d3ae62);color:#18263a;font-size:11px;font-weight:900;letter-spacing:.2px}.hero-link span{font-size:16px}.hero-link.secondary-link{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.2);color:#e2eaf4}.hero-console{position:relative;overflow:hidden;color:#f4f7fb;padding:22px 23px 18px;border-radius:19px;border:1px solid rgba(255,255,255,.19);background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));box-shadow:0 22px 65px rgba(0,0,0,.22);backdrop-filter:blur(14px);animation:consoleEnter .8s cubic-bezier(.2,.75,.2,1) both}.hero-console:before{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(241,219,168,.14);border-radius:50%;right:-120px;top:-120px;box-shadow:0 0 0 20px rgba(255,255,255,.018),0 0 0 42px rgba(255,255,255,.012);pointer-events:none}.console-top,.console-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#9eafc4;font-size:8px;letter-spacing:1.5px;font-weight:800}.live-indicator{color:#b7dfce;font-size:8px;white-space:nowrap}.console-main{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:28px 0 23px}.console-main>div:first-child small,.console-main>div:first-child span{display:block;color:#a9b8ca;font-size:9px;letter-spacing:1.5px}.console-main strong{display:block;color:#fff;font-size:66px;line-height:1.08;font-weight:900;letter-spacing:-3px;color:#fff}.console-main>div:first-child span{letter-spacing:.2px;font-size:11px}.console-ring{width:104px;height:104px;flex:none;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(241,219,168,.55);background:radial-gradient(circle,rgba(214,179,106,.16),transparent 66%);box-shadow:0 0 0 9px rgba(214,179,106,.055),inset 0 0 24px rgba(214,179,106,.08)}.console-ring>div{display:flex;flex-direction:column;align-items:center;color:#f1dba8}.console-ring b{font-size:27px;line-height:1}.console-ring small{font-size:9px;letter-spacing:2px}.console-divider{height:1px;background:rgba(255,255,255,.12)}.console-metrics{display:grid;grid-template-columns:repeat(3,1fr);padding:17px 0 15px}.console-metrics div{display:flex;flex-direction:column;gap:1px;padding-left:13px;border-left:1px solid rgba(255,255,255,.12)}.console-metrics div:last-child{border:0}.console-metrics b{color:#fff;font-size:22px;line-height:1.2}.console-metrics span{color:#9eafc4;font-size:8px;letter-spacing:1.3px}.console-foot{font-size:7px;letter-spacing:1px}.hero-bottomline{display:flex;align-items:center;justify-content:center;gap:15px;color:#91a4ba;font-size:8px;letter-spacing:1.8px;padding-top:19px;border-top:1px solid rgba(255,255,255,.1)}.hero-bottomline i{width:3px;height:3px;border-radius:50%;background:#d6b36a}
+.mainnav{position:sticky;top:0;z-index:50;padding:0 clamp(14px,3vw,30px);background:rgba(255,255,255,.91);border-bottom:1px solid #e3e9f1;backdrop-filter:blur(18px);box-shadow:0 6px 24px rgba(17,35,60,.055)}.navinner{max-width:1180px;min-height:66px;display:flex;justify-content:space-between;align-items:center;gap:18px}.nav-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:#172d49;font-size:13px;letter-spacing:1px}.nav-brand span{width:31px;height:31px;border-radius:9px;background:#142b47;color:#f1dba8;display:grid;place-items:center;font-size:9px;font-weight:900}.nav-links{direction:ltr;display:flex;align-items:center;gap:6px}.nav-links a{padding:9px 13px;border-radius:9px;border:1px solid transparent;background:transparent;color:#586a80;font-size:11px;font-weight:750;white-space:nowrap;text-decoration:none;transition:all .2s}.nav-links a:hover,.nav-links a.active{background:#f0f3f7;border-color:#e1e7ef;color:#172e4b}.toolbar{position:relative;top:auto;z-index:5;background:transparent;border:0;padding:0 0 20px;backdrop-filter:none}.tools{max-width:none;display:flex;gap:9px}.search{min-width:0;flex:1;border-radius:11px;padding:11px 14px;font-size:12px}.toolbar button{font-size:11px;border:1px solid #e0e6ee;background:#fff;color:#263d5a;box-shadow:0 3px 9px rgba(18,38,65,.035)}
+.overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:10px 0 19px}.overview-card{position:relative;overflow:hidden;min-height:228px;padding:22px;border:1px solid #e2e8f0;border-radius:17px;background:linear-gradient(145deg,#fff,#fbfcfe);box-shadow:0 8px 24px rgba(18,38,65,.04);transition:transform .25s,box-shadow .25s,border-color .25s}.overview-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(18,38,65,.09);border-color:#ccd8e6}.overview-card-dark{background:linear-gradient(145deg,#10213a,#1c3b5d);border-color:#203e61;color:#fff}.overview-card-dark:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff13;border-radius:50%;right:-90px;bottom:-120px;box-shadow:0 0 0 20px #ffffff08,0 0 0 40px #ffffff05}.overview-icon{width:31px;height:31px;border-radius:9px;display:grid;place-items:center;background:#203b5b;color:#f0d79e;font-size:10px;font-weight:900}.gold-icon{background:#f4eedf;color:#967230}.blue-icon{background:#eaf0f8;color:#436b9a}.overview-label{margin-top:17px;font-size:8px;font-weight:900;letter-spacing:1.5px;color:#8795a8}.overview-card-dark .overview-label{color:#a8b8ca}.overview-card>strong{display:block;font-size:41px;line-height:1.1;letter-spacing:-1.5px;margin-top:4px;color:#192f4d}.overview-card-dark>strong{color:#f4dcaa}.overview-card h3{margin:2px 0 4px;font-size:14px;color:#1a304d}.overview-card-dark h3{color:#fff}.overview-card p{margin:0;color:#7c899b;font-size:10px;line-height:1.7;max-width:300px}.overview-card-dark p{color:#b2c0d0}.overview-card a{display:inline-flex;align-items:center;gap:13px;margin-top:15px;text-decoration:none;color:#315b89;font-size:10px;font-weight:900}.overview-card-dark a{color:#f0d79e}.learning-strip{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 20px;margin:0 0 36px;border:1px solid #e2e8f0;border-radius:14px;background:rgba(255,255,255,.72)}.learning-strip>div{display:flex;flex-direction:column;gap:2px}.learning-kicker{color:#a27d3d;font-size:8px;font-weight:900;letter-spacing:1.5px}.learning-strip b{font-size:14px;color:#1b3453}.learning-strip b i{font-style:normal;color:#c59b4e;padding:0 5px}.learning-strip p{margin:0;color:#78869a;font-size:10px;text-align:right}.intro{padding:0;margin:0 0 22px;background:transparent;border:0;box-shadow:none}.intro-heading{padding:26px 28px 20px;border:1px solid #e2e8f0;border-radius:18px 18px 0 0;background:#fff}.intro-heading h2{margin:7px 0 4px;font-size:24px;letter-spacing:-.5px;color:#172e4b}.intro-heading p{margin:0;color:#718097;font-size:12px;max-width:830px}.intro-instructions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#e2e8f0;border:1px solid #e2e8f0;border-top:0;overflow:hidden}.intro-instructions>div{padding:17px 20px;background:#f9fbfd;display:flex;flex-direction:column;gap:4px}.intro-instructions b{color:#233e5f;font-size:10px;letter-spacing:.5px}.intro-instructions span{color:#78869a;font-size:10px;line-height:1.6}.source-note{border:1px solid #eee2c6;border-top:0;border-radius:0 0 16px 16px;padding:12px 18px;background:#fffaf0;color:#76633f;font-size:10px;line-height:1.8}.source-note b{color:#8c692d}.study-toolbar{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:34px 0 13px;padding-bottom:13px;border-bottom:1px solid #dfe6ef}.study-toolbar h2{margin:4px 0 0;color:#172e4b;font-size:22px}.study-toolbar-note{color:#8592a4;font-size:9px;letter-spacing:1px}
+.section-shell{padding:clamp(21px,3vw,34px);border-radius:19px;background:#fff;border:1px solid #e1e8f0;box-shadow:var(--v4-shadow);margin:28px 0;scroll-margin-top:95px}.section-kicker{font-family:Inter,Arial,sans-serif;font-size:8px;letter-spacing:1.7px;padding:6px 10px;background:#f7f3e9;border-color:#eee4cd;color:#927039}.section-title{font-size:clamp(22px,3vw,29px);color:#162e4d;margin:12px 0 4px}.section-desc{font-size:12px;color:#78869a}.quiz-intro{display:flex;flex-wrap:wrap;gap:7px}.stat{border:1px solid #e5eaf1;background:#f7f9fc;border-radius:7px;padding:7px 10px;color:#54677f;font-size:9px;letter-spacing:.2px}.assessment-progress{max-width:none;width:min(100%,560px);margin:16px 0 20px;padding:14px 16px;border:1px solid #e5eaf1;border-radius:12px;background:#fafbfd}.assessment-progress-top{font-size:10px}.assessment-progress .progress-track{height:6px}.mc-card,.essay-card{padding:clamp(15px,2vw,21px);margin:13px 0;border-radius:14px;border-color:#e5eaf1;box-shadow:0 4px 14px rgba(20,39,65,.025)}.mc-title,.essay-title{font-size:13px;color:#1b3453}.question-index{font-size:8px;letter-spacing:1.6px}.mc-option{display:grid;grid-template-columns:17px 27px 1fr;align-items:center;gap:10px;border:1px solid #e8edf3;border-radius:10px;padding:11px 13px;margin:7px 0;background:#fff}.option-letter{width:25px;height:25px;display:grid;place-items:center;border-radius:7px;background:#f0f3f8;color:#53677f;font-size:9px;font-weight:900}.option-text{font-size:11px;line-height:1.55}.mc-option input{margin:0}.mc-option.correct .option-letter{background:#d9f0e6;color:#157452}.mc-option.wrong .option-letter{background:#f8e1e4;color:#a13b48}.mc-feedback,.essay-feedback{font-size:11px}.result-box{margin:16px 0;border-radius:14px}.result-score{font-size:38px}.essay-card textarea{width:100%;min-height:135px;font-size:12px}.quiz-actions{display:flex;flex-wrap:wrap;gap:9px}.btn-primary,.btn-gold,.btn-light{font-size:10px;letter-spacing:.15px}.part{margin:28px 0 38px}.part-head{font-size:18px}.qcard{border-radius:13px}.qtop{padding:15px 17px}.qtitle{font-size:12px}.body{padding:18px}.answer,.english{font-size:12px}.explain{font-size:12px}.solve-table{display:block;max-width:100%;overflow-x:auto;white-space:nowrap;border-collapse:separate;border-spacing:0}.solve-table th,.solve-table td{font-size:11px;padding:8px}.formula{max-width:100%;overflow-x:auto;white-space:normal;overflow-wrap:anywhere;font-size:12px}.footer{margin-top:46px;padding:42px 20px 30px}.footer-name{font-size:clamp(18px,2.5vw,22px)}
+@keyframes consoleEnter{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:900px){.hero-layout{grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:28px}.overview-grid{gap:11px}.overview-card{padding:18px;min-height:220px}.navinner{align-items:flex-start;padding:10px 0}.nav-links a{padding:8px 9px;font-size:10px}}
+@media(max-width:680px){html{scroll-padding-top:75px}.hero{min-height:0;padding:17px 17px 24px}.hero-topline{padding-bottom:18px}.brand-symbol{width:36px;height:36px}.brand-lockup b{font-size:9px}.brand-lockup small{font-size:7px}.semester-chip{font-size:7px;padding:7px 9px;letter-spacing:.7px}.hero-layout{grid-template-columns:1fr;gap:24px;padding:28px 0 21px}.hero h1{font-size:clamp(42px,12vw,60px);letter-spacing:-1.8px;margin:16px 0 8px}.hero p{font-size:12px;margin-top:12px}.hero h2{font-size:16px!important}.hero-actions{margin-top:18px}.hero-link{flex:1;padding:11px 10px;font-size:9px;gap:7px}.hero-console{max-width:460px;width:100%;margin:auto;padding:17px}.console-main{padding:18px 0}.console-main strong{font-size:55px}.console-ring{width:84px;height:84px}.hero-bottomline{justify-content:flex-start;overflow-x:auto;white-space:nowrap;font-size:7px;gap:10px}.mainnav{padding:0 13px}.navinner{display:block;min-height:0;padding:9px 0}.nav-brand{display:none}.nav-links{width:100%;overflow-x:auto;scrollbar-width:none}.nav-links::-webkit-scrollbar{display:none}.nav-links a{flex:none;font-size:9px;padding:8px 10px;background:#f5f7fa;border-color:#edf0f4}.toolbar{padding-bottom:13px}.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.search{grid-column:1/-1;width:100%}.toolbar button{font-size:9px;padding:9px 5px}.overview-grid{grid-template-columns:1fr;gap:9px;margin:3px 0 13px}.overview-card{min-height:0;padding:16px 17px;display:grid;grid-template-columns:42px 1fr;column-gap:12px;align-items:center}.overview-icon{grid-column:1;grid-row:1/4}.overview-label{grid-column:2;margin:0}.overview-card>strong{grid-column:2;font-size:31px}.overview-card h3{grid-column:2;margin:0}.overview-card p,.overview-card a{grid-column:2}.overview-card p{font-size:9px}.overview-card a{margin-top:8px}.learning-strip{align-items:flex-start;flex-direction:column;padding:14px 15px;gap:6px;margin-bottom:23px}.learning-strip p{text-align:left;font-size:9px}.learning-strip b{font-size:12px}.intro-heading{padding:19px 17px 15px}.intro-heading h2{font-size:21px}.intro-instructions{grid-template-columns:1fr;gap:1px}.intro-instructions>div{padding:11px 15px}.source-note{font-size:9px;padding:11px 14px}.study-toolbar{align-items:flex-start;flex-direction:column;margin:25px 0 11px}.study-toolbar h2{font-size:19px}.study-toolbar-note{display:none}.section-shell{padding:17px 13px;margin:19px 0;border-radius:15px}.section-title{font-size:22px}.section-desc{font-size:11px}.quiz-intro{gap:5px}.stat{font-size:8px;padding:6px 8px}.mc-card,.essay-card{padding:13px 11px}.mc-title,.essay-title{font-size:11px}.mc-option{grid-template-columns:16px 24px 1fr;padding:9px;gap:7px}.option-letter{width:23px;height:23px}.option-text{font-size:10px}.essay-card textarea{min-height:125px;font-size:11px}.quiz-actions button{flex:1}.qtop{padding:12px 10px;gap:9px}.num{min-width:39px;padding:3px 6px}.qtitle{font-size:10px}.body{padding:13px 10px}.formula{font-size:10px;padding:11px}.solve-step{grid-template-columns:27px 1fr;gap:9px}.solve-step .step-no{width:25px;height:25px;font-size:10px}.solve-content{padding:11px}.solve-table th,.solve-table td{font-size:9px;padding:6px 5px}.footer{padding:32px 15px 25px}.footer-brand{flex-direction:column}.footer-logo{width:68px;height:68px}.footer-name{font-size:18px}.footer-caption{font-size:8px}.footer>div:not(.footer-brand){font-size:9px}}
+@media(max-width:380px){.semester-chip{font-size:6px}.brand-lockup small{letter-spacing:.5px}.hero-link{font-size:8px}.console-metrics b{font-size:18px}.console-metrics span{font-size:7px}.mc-option{grid-template-columns:14px 22px 1fr;gap:6px}.option-text{font-size:9px}}
+@media(min-width:681px) and (max-width:1024px){main{padding-left:20px;padding-right:20px}.overview-card{padding:17px}.hero-layout{gap:25px}.hero-console{padding:18px}.console-ring{width:85px;height:85px}}
+@media(prefers-reduced-motion:reduce){.hero-console,.footer-logo,.hero:before,.hero:after{animation:none!important}}
+
+
+/* =====================================================================
+   V5 — Refined navigation, unified search dock and study-library hierarchy
+   ===================================================================== */
+:root{
+  --v5-ink:#172b45;
+  --v5-muted:#74839a;
+  --v5-line:#dfe6ef;
+  --v5-soft:#f5f8fc;
+  --v5-navy:#142943;
+  --v5-gold:#cba45c;
+  --v5-shadow:0 12px 34px rgba(20,42,68,.075);
+}
+html{scroll-padding-top:150px}
+.mainnav{
+  position:sticky;top:0;z-index:80;
+  min-height:70px;padding:0 clamp(14px,3vw,34px);
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid #e5eaf1;
+  box-shadow:0 5px 22px rgba(20,42,68,.045);
+  backdrop-filter:blur(18px);
+}
+.navinner{
+  width:min(100%,1320px);min-height:70px;height:70px;margin:0 auto;
+  display:flex;justify-content:space-between;align-items:center;gap:22px;
+}
+.nav-brand{
+  display:inline-flex;align-items:center;gap:10px;flex:none;
+  min-height:44px;padding:5px 12px 5px 6px;
+  border:1px solid #e3e9f1;border-radius:13px;
+  background:linear-gradient(145deg,#fff,#f5f8fb);
+  color:#172d49;text-decoration:none;letter-spacing:1px;
+  box-shadow:0 3px 10px rgba(20,42,68,.035);
+}
+.nav-brand span{
+  width:34px;height:34px;border-radius:10px;background:#142b47;color:#f1dba8;
+  display:grid;place-items:center;font-size:10px;font-weight:950;
+}
+.nav-brand b{font-size:13px;letter-spacing:1.2px}
+.nav-links{direction:ltr;display:flex;align-items:center;justify-content:flex-start;gap:5px;min-width:0}
+.nav-links a{
+  display:inline-flex;align-items:center;gap:6px;min-height:40px;
+  padding:9px 14px;border:1px solid transparent;border-radius:10px;
+  background:transparent;color:#586a80;font-size:12px;font-weight:750;
+  white-space:nowrap;text-decoration:none;transition:background .2s,border-color .2s,color .2s,transform .2s;
+}
+.nav-links a:hover,.nav-links a.active{background:#f1f5f9;border-color:#e2e8f0;color:#172e4b;transform:translateY(-1px)}
+.nav-links a:last-child{color:#8b6b31}
+
+.toolbar{
+  position:sticky;top:70px;z-index:70;
+  padding:12px clamp(14px,3vw,34px) 14px;
+  margin:0;background:rgba(245,248,252,.96);
+  border-bottom:1px solid #e1e8f0;backdrop-filter:blur(18px);
+}
+.tools{
+  width:min(100%,1320px);max-width:1320px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:12px 14px;border:1px solid #e0e7f0;border-radius:16px;
+  background:linear-gradient(135deg,#fff 0%,#fbfcfe 100%);
+  box-shadow:0 7px 22px rgba(20,42,68,.055);
+}
+.search-area{display:grid;grid-template-columns:auto minmax(200px,1fr);align-items:center;column-gap:14px;row-gap:4px;flex:1;min-width:0}
+.search-heading{display:flex;flex-direction:column;gap:0;min-width:120px;direction:ltr;text-align:left;line-height:1.35}
+.search-eyebrow{font-size:8px;font-weight:900;letter-spacing:1.45px;color:#a17a36}
+.search-heading strong{font-size:12px;font-weight:850;color:#223b5b}
+.search-count{color:#8290a3;font-family:Inter,Arial,sans-serif;font-size:8px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+.search-field{
+  position:relative;display:flex;align-items:center;gap:9px;min-width:0;
+  min-height:46px;padding:0 13px;border:1px solid #dce5ef;border-radius:12px;
+  background:#f8fafc;transition:border-color .2s,box-shadow .2s,background .2s,transform .2s;
+}
+.search-field:focus-within{
+  border-color:#7995b7;background:#fff;
+  box-shadow:0 0 0 4px rgba(65,111,164,.12),0 5px 16px rgba(31,63,99,.055);
+  transform:translateY(-1px);
+}
+.search-field>svg{width:19px;height:19px;flex:none;fill:none;stroke:#75869c;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.search-field input.search{
+  display:block;flex:1;min-width:0;width:100%;height:44px;margin:0;padding:0 2px;
+  border:0!important;border-radius:0!important;outline:0!important;box-shadow:none!important;
+  background:transparent!important;background-color:transparent!important;
+  color:#172b45!important;-webkit-text-fill-color:#172b45!important;caret-color:#b18a48;
+  font-family:Inter,"Segoe UI",Tahoma,Arial,sans-serif;font-size:13px;font-weight:600;line-height:1.4;
+  direction:auto;text-align:start;appearance:none;-webkit-appearance:none;
+}
+.search-field input.search:focus{border:0!important;outline:0!important;box-shadow:none!important}
+.search-field input.search::placeholder{color:#8b97a8!important;-webkit-text-fill-color:#8b97a8!important;opacity:1;font-weight:450}
+.search-field input.search::-webkit-search-cancel-button,.search-field input.search::-webkit-search-decoration{-webkit-appearance:none}
+.search-field input.search:-webkit-autofill,.search-field input.search:-webkit-autofill:hover,.search-field input.search:-webkit-autofill:focus{
+  -webkit-text-fill-color:#172b45!important;box-shadow:0 0 0 1000px #f8fafc inset!important;transition:background-color 9999s ease-out 0s;
+}
+.search-clear{
+  display:grid;place-items:center;flex:none;width:27px;height:27px;padding:0;border:0;border-radius:8px;
+  background:#e9eef4;color:#53667e;font-size:19px;line-height:1;cursor:pointer;
+}
+.search-clear:hover{background:#dce5ef;color:#172b45}
+.search-clear[hidden]{display:none!important}
+.search-status{grid-column:2;color:#8693a5;font-size:9px;line-height:1.2;direction:ltr;text-align:left;min-height:11px}
+.toolbar-actions{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex:none}
+.toolbar-actions .tool-button{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:43px;
+  padding:9px 12px;border:1px solid #e0e7ef;border-radius:10px;
+  background:#f6f8fb;color:#304863;font-size:10px;font-weight:800;white-space:nowrap;
+  box-shadow:none;transition:transform .2s,border-color .2s,background .2s,box-shadow .2s;
+}
+.toolbar-actions .tool-button:hover{transform:translateY(-2px);border-color:#c9d5e3;background:#fff;box-shadow:0 5px 13px rgba(20,42,68,.07)}
+.toolbar-actions .tool-print{background:#172e4b;border-color:#172e4b;color:#fff}
+.toolbar-actions .tool-print:hover{background:#234365;border-color:#234365}
+.tool-icon{display:grid;place-items:center;width:20px;height:20px;border-radius:6px;background:#e7edf5;color:#294767;font-size:14px;line-height:1}
+.tool-print .tool-icon{background:rgba(255,255,255,.13);color:#f0d79e}
+
+/* A more editorial, clearly segmented question library */
+.study-toolbar{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+  margin:28px 0 16px;padding:0 2px 13px;border-bottom:1px solid #dce4ee;
+}
+.study-toolbar h2{font-size:clamp(20px,2.2vw,25px);font-weight:900;letter-spacing:-.45px;color:#172e4b}
+.study-toolbar-note{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid #e2e8f0;border-radius:9px;background:#fff;color:#75849a;font-size:9px;letter-spacing:.5px}
+.part.topic-block{margin:25px 0 37px;scroll-margin-top:155px}
+.part-head{
+  position:relative;display:flex;align-items:center;gap:11px;min-height:58px;
+  margin:0 0 12px;padding:10px 14px;border:1px solid #e0e7f0;border-radius:13px;
+  background:linear-gradient(110deg,#fff 0%,#f9fbfd 100%);
+  color:#182f4d;font-size:16px;font-weight:900;box-shadow:0 4px 15px rgba(20,42,68,.035);
+}
+.part-head:before{display:none}
+.part-number{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:9px;background:#172e4b;color:#f0d79e;font-family:Inter,Arial,sans-serif;font-size:10px;font-weight:950;letter-spacing:.6px}
+.part-name{flex:1;min-width:0;line-height:1.45}
+.part-count{flex:none;padding:5px 9px;border:1px solid #e4eaf1;border-radius:30px;background:#f5f8fb;color:#7b899d;font-family:Inter,Arial,sans-serif;font-size:8px;font-weight:850;letter-spacing:1px;white-space:nowrap}
+.qcard{border:1px solid #e2e8f0;border-radius:13px;margin:9px 0;background:#fff;box-shadow:0 3px 12px rgba(20,42,68,.025);transition:transform .2s,box-shadow .2s,border-color .2s}
+.qcard:hover{transform:translateY(-1px);border-color:#cad6e4;box-shadow:0 8px 20px rgba(20,42,68,.06)}
+.qcard.open{border-color:#cbd8e7;box-shadow:0 8px 24px rgba(20,42,68,.065)}
+.qtop{min-height:60px;padding:13px 16px;gap:13px;align-items:center;cursor:pointer;outline:none}
+.qtop:focus-visible{box-shadow:inset 0 0 0 3px rgba(69,111,161,.22);border-radius:12px}
+.num{display:grid;place-items:center;min-width:45px;min-height:31px;padding:3px 7px;border-radius:8px;background:#eef3f8;border-color:#e1e8f0;color:#294563;font-size:10px;font-weight:900}
+.qtitle{font-size:12px;line-height:1.65;color:#273c58;font-weight:750}
+.arrow{width:27px;height:27px;border:1px solid #e8edf3;background:#f7f9fc;color:#718198;font-size:16px}
+.qcard.open .arrow{background:#eaf0f7;border-color:#d9e3ee;color:#294563}
+.qcard .body{padding:20px 21px 23px;animation:expandIn .24s ease both}
+.qcard[hidden],.part[hidden]{display:none!important}
+.empty{margin:24px 0;padding:28px;border:1px dashed #cbd6e3;border-radius:14px;background:#fff;color:#718198;text-align:center}
+
+@media(max-width:1000px){
+  .tools{gap:10px;padding:11px}
+  .search-area{grid-template-columns:1fr;row-gap:6px}
+  .search-heading{flex-direction:row;align-items:baseline;justify-content:space-between;gap:10px}
+  .search-count{font-size:7px}
+  .search-status{grid-column:1}
+  .toolbar-actions .tool-button{padding:9px 10px}
+}
+@media(max-width:720px){
+  html{scroll-padding-top:116px}
+  .mainnav{min-height:58px;padding:0 12px}
+  .navinner{height:58px;min-height:58px;display:block;padding:6px 0}
+  .nav-brand{display:none}
+  .nav-links{width:100%;height:44px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;gap:5px;justify-content:flex-start}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{flex:none;min-height:36px;padding:8px 11px;border:1px solid #e9edf3;background:#f7f9fb;font-size:10px}
+  .toolbar{top:58px;padding:9px 12px 11px}
+  .tools{display:flex;flex-direction:column;align-items:stretch;gap:9px;padding:10px;border-radius:13px}
+  .search-area{display:grid;grid-template-columns:1fr;gap:5px;width:100%}
+  .search-heading{display:flex;align-items:baseline;justify-content:space-between;gap:9px}
+  .search-eyebrow{font-size:7px}
+  .search-heading strong{font-size:11px}
+  .search-field{min-height:43px;padding:0 10px}
+  .search-field input.search{height:41px;font-size:12px}
+  .toolbar-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
+  .toolbar-actions .tool-button{min-width:0;min-height:39px;padding:7px 5px;font-size:9px;gap:4px}
+  .tool-icon{width:17px;height:17px;font-size:12px}
+  .study-toolbar{margin:23px 0 13px;align-items:flex-start;gap:7px;flex-direction:column}
+  .study-toolbar h2{font-size:20px}
+  .study-toolbar-note{font-size:8px}
+  .part.topic-block{margin:21px 0 29px;scroll-margin-top:125px}
+  .part-head{min-height:52px;padding:8px 10px;gap:8px;font-size:13px;border-radius:11px}
+  .part-number{width:30px;height:30px;font-size:9px}
+  .part-count{font-size:7px;padding:4px 7px;letter-spacing:.5px}
+  .qtop{min-height:55px;padding:12px 10px;gap:9px}
+  .num{min-width:38px;min-height:28px;font-size:9px}
+  .qtitle{font-size:10px;line-height:1.55}
+  .qcard .body{padding:14px 11px 17px}
+}
+@media(max-width:380px){
+  .toolbar-actions .tool-button{font-size:8px}
+  .toolbar-actions .tool-icon{display:none}
+  .part-head{font-size:11px}
+  .part-count{font-size:6px;padding:4px 6px}
+}
+@media(prefers-reduced-motion:reduce){
+  .qcard,.nav-links a,.toolbar-actions .tool-button,.search-field{transition:none!important}
+}
+@media print{
+  .mainnav,.toolbar{display:none!important}
+  .part-head{box-shadow:none;background:#fff}
+  .qcard{box-shadow:none}
+}
+
+
+/* Compact touch layout: keep the question area visible on phones */
+@media(max-width:720px){
+  .toolbar{padding:7px 10px 9px}
+  .tools{gap:7px;padding:8px 9px}
+  .search-heading,.search-status{display:none}
+  .search-area{display:block;width:100%}
+  .search-field{min-height:40px}
+  .search-field input.search{height:38px}
+  .toolbar-actions .tool-button{min-height:36px}
+  .nav-links{gap:3px}
+  .nav-links a{font-size:9px;padding:7px 8px}
+}
+
+
+/* LTR typography for the English question bank and assessments */
+.study-toolbar{direction:ltr}
+.study-toolbar-note{direction:ltr}
+.part-head{direction:ltr;text-align:left}
+.part-name{direction:ltr;text-align:left}
+.qtop{direction:ltr;text-align:left}
+.qtitle{direction:ltr;text-align:left}
+.search-field input.search:placeholder-shown{direction:rtl;text-align:right}
+#mc-quiz,#essay-quiz{direction:ltr;text-align:left}
+#mc-quiz .section-kicker,#essay-quiz .section-kicker{direction:ltr}
+#mc-quiz .mc-title,#essay-quiz .essay-title,
+#mc-quiz .option-text,#mc-quiz .mc-feedback,#essay-quiz .essay-feedback,
+#essay-quiz .essay-card textarea{direction:ltr;text-align:left;color:#20344f}
+#essay-quiz .essay-card textarea::placeholder{color:#8997a9;opacity:1}
+@media(max-width:720px){
+  .part-head{direction:ltr;text-align:left}
+  .qtop{direction:ltr;text-align:left}
+}
+
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-noise" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-topline">
+      <a class="brand-lockup" href="#top" aria-label="IT313 Study Portal home"><span class="brand-symbol">EG</span><span><b>ACADEMIC STUDY PORTAL</b><small>FACULTY OF COMPUTERS & INFORMATICS</small></span></a>
+      <span class="semester-chip"><i></i> FIRST SEMESTER · 2026/2027</span>
+    </div>
+    <div class="hero-layout">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> TANTA UNIVERSITY · LEVEL 4 · IT313</div>
+        <h1>Network <em>Security</em></h1>
+        <h2>Study smarter. Practice deeper. Perform better.</h2>
+        <p>A complete learning environment for the IT313 revision bank. Explore all 48 explained questions, master the worked calculations, and test your understanding through two structured English assessments.</p>
+        <div class="hero-actions">
+          <a class="hero-link" href="#study">Explore Study Modules <span aria-hidden="true">↘</span></a>
+          <a class="hero-link secondary-link" href="https://www.youtube.com/channel/UCPDiJfqsEA3Z6h_omiqhSbQ" target="_blank" rel="noopener noreferrer">YouTube Channel <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-console" aria-label="Course overview">
+        <div class="console-top"><span>COURSE SNAPSHOT</span><span class="live-indicator">● READY TO STUDY</span></div>
+        <div class="console-main"><div><small>REVISION BANK</small><strong>48</strong><span>explained questions</span></div><div class="console-ring"><div><b>IT</b><small>313</small></div></div></div>
+        <div class="console-divider"></div>
+        <div class="console-metrics"><div><b>15</b><span>MCQ</span></div><div><b>15</b><span>WRITTEN</span></div><div><b>06</b><span>TOPICS</span></div></div>
+        <div class="console-foot"><span>INFORMATION & COMPUTER NETWORK SECURITY</span><span>2026—27</span></div>
+      </aside>
+    </div>
+    <div class="hero-bottomline"><span>CONCEPTS</span><i></i><span>CLASSICAL CIPHERS</span><i></i><span>MODERN CRYPTOGRAPHY</span><i></i><span>RSA & HASHING</span></div>
+  </div>
+</header>
+<nav class="mainnav" aria-label="Main navigation"><div class="navinner">
+  <a class="nav-brand" href="#top" aria-label="IT313 Study Portal home"><span>EG</span><b>IT313</b></a>
+  <div class="nav-links">
+    <a href="#study">Study Guide</a>
+    <a href="#mc-quiz">MCQ Assessment</a>
+    <a href="#essay-quiz">Written Assessment</a>
+    <a href="https://www.youtube.com/channel/UCPDiJfqsEA3Z6h_omiqhSbQ" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+  </div>
+</div></nav>
+<nav class="toolbar" aria-label="Question search and study controls"><div class="tools">
+  <div class="search-area">
+    <div class="search-heading"><span class="search-eyebrow">QUESTION LIBRARY</span><strong>Find a question</strong><span class="search-count" id="search-count">48 QUESTIONS</span></div>
+    <label class="search-field" for="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.2 4.2"></path></svg>
+      <input id="search" class="search" type="search" dir="auto" autocomplete="off" spellcheck="false" placeholder="ابحث برقم السؤال أو كلمة من السؤال..." aria-label="Search questions">
+      <button class="search-clear" id="clear-search" type="button" aria-label="Clear search" title="Clear search" hidden>×</button>
+    </label>
+    <span class="search-status" id="search-status" aria-live="polite">Showing all 48 questions</span>
+  </div>
+  <div class="toolbar-actions">
+    <button class="tool-button secondary" type="button" onclick="toggleAll(true)"><span class="tool-icon" aria-hidden="true">＋</span><span>فتح الكل</span></button>
+    <button class="tool-button secondary" type="button" onclick="toggleAll(false)"><span class="tool-icon" aria-hidden="true">−</span><span>إغلاق الكل</span></button>
+    <button class="tool-button tool-print" type="button" onclick="window.print()"><span class="tool-icon" aria-hidden="true">↧</span><span>طباعة / حفظ PDF</span></button>
+  </div>
+</div></nav>
+<main>
+<section class="overview-grid" aria-label="Portal overview">
+  <article class="overview-card overview-card-dark"><div class="overview-icon">01</div><div class="overview-label">LEARN THE CONCEPTS</div><strong>48</strong><h3>Explained Questions</h3><p>Original questions, model answers and clear Arabic explanations.</p><a href="#study">Open study guide <span>↗</span></a></article>
+  <article class="overview-card"><div class="overview-icon gold-icon">02</div><div class="overview-label">CHECK YOUR KNOWLEDGE</div><strong>15</strong><h3>Multiple-Choice Questions</h3><p>15 English MCQs covering the complete revision bank.</p><a href="#mc-quiz">Start MCQ test <span>↗</span></a></article>
+  <article class="overview-card"><div class="overview-icon blue-icon">03</div><div class="overview-label">WRITE & GET FEEDBACK</div><strong>15</strong><h3>Written Questions</h3><p>Structured written practice with rubric-based feedback.</p><a href="#essay-quiz">Start written test <span>↗</span></a></article>
+</section>
+<section class="learning-strip"><div><span class="learning-kicker">YOUR REVISION WORKFLOW</span><b>Understand <i>→</i> Practice <i>→</i> Evaluate</b></div><p>Move through the topics at your own pace. Your assessments run locally in this page.</p></section>
+<section id="study" class="intro"><div class="intro-heading"><span class="section-kicker">LEARNING LIBRARY · 06 PARTS</span><h2>Complete Study Guide</h2><p>ابدأ بنص السؤال، ثم اقرأ الإجابة النموذجية، وبعدها افتح الشرح. في المسائل ستجد خطوات مرتبة توضح المعطيات والقانون والتعويض والحساب والباقي والناتج النهائي.</p></div>
+<div class="intro-instructions"><div><b>01 · Read</b><span>Review the original question and model answer.</span></div><div><b>02 · Understand</b><span>Follow the explanation and worked steps.</span></div><div><b>03 · Apply</b><span>Test yourself using the English assessments.</span></div></div>
+<div class="source-note"><b>Study note:</b> المحتوى مبني على ملف IT313 Revision Question Bank المرفق. الشرح يوضّح الأفكار ولا يستبدل نص الإجابة النموذجية. تقييم المقالي آلي مبدئيًا ويعتمد على Rubric وكلمات مفتاحية، وليس فهمًا دلاليًا كاملًا؛ لذلك قد لا يتعرف على كل صياغة صحيحة.</div>
+</section>
+<div class="study-toolbar"><div><span class="section-kicker">QUESTION LIBRARY</span><h2>Browse the 48 Questions</h2></div><div class="study-toolbar-note">Search · Expand · Review</div></div>
+<div id="content"></div><div id="empty" class="empty">No matching questions found.</div>
+<section id="mc-quiz" class="section-shell quiz-section">
+<div class="section-kicker">KNOWLEDGE CHECK · 01</div><h2 class="section-title">Multiple-Choice Assessment</h2>
+<p class="section-desc">15 carefully selected questions covering all six course sections. Choose one answer for each question, submit your assessment, and review the correct answers with explanations.</p>
+<div class="quiz-intro"><span class="stat">15 Questions</span><span class="stat">1 Point Each</span><span class="stat">Total: 15 Points</span><span class="stat">All 6 Topics</span></div><div class="assessment-progress"><div class="assessment-progress-top"><span>Answer progress</span><strong id="mc-progress-label">0 / 15 answered</strong></div><div class="progress-track"><div class="progress-fill" id="mc-progress-fill" style="width:0%"></div></div></div>
+<div id="mc-questions" aria-label="Multiple-choice questions"></div><div id="mc-result" class="result-box" aria-live="polite"></div>
+<div class="quiz-actions"><button class="btn-gold" id="mc-submit">Submit Assessment</button><button class="btn-light" id="mc-reset">Reset Answers</button></div>
+</section>
+<section id="essay-quiz" class="section-shell quiz-section">
+<div class="section-kicker">WRITE · SUBMIT · GET FEEDBACK · 02</div><h2 class="section-title">Written-Response Assessment</h2>
+<p class="section-desc">Answer all 15 questions in English. Submit each response to receive a rubric-based review showing the key points detected, missing points, and a focused improvement tip.</p>
+<div class="solve-warning"><b>How marking works:</b> Responses are checked locally against a structured rubric and accepted key phrases. This is not AI semantic grading, so a correct idea written in an unexpected way may not be recognized. Use the feedback as study guidance and compare your response with the model explanation.</div>
+<div id="essay-questions" aria-label="Written-response questions"></div><div id="essay-total" class="result-box" aria-live="polite"></div>
+<div class="quiz-actions"><button class="btn-gold" id="essay-total-btn">Calculate Written-Test Score</button><button class="btn-light" id="essay-reset">Clear All Responses</button></div>
+</section>
+</main>
+<footer class="footer"><div class="footer-brand">
+<svg class="footer-logo" viewBox="0 0 100 100" role="img" aria-label="شعار إبراهيم الغزالي">
+<circle cx="50" cy="50" r="46" fill="#172b4d" stroke="#d8ad55" stroke-width="3"/><circle cx="50" cy="50" r="37" fill="none" stroke="#f2d18b" stroke-width="1.5"/>
+<path d="M25 65 L50 25 L75 65" fill="none" stroke="#d8ad55" stroke-width="3" stroke-linecap="round"/><text x="50" y="59" font-size="25" text-anchor="middle" font-family="Arial" font-weight="bold" fill="#fff">EG</text><path d="M34 72 H66" stroke="#f2d18b" stroke-width="2" stroke-linecap="round"/>
+</svg><div><div class="footer-name">المهندس إبراهيم الغزالي</div><div class="footer-caption">IT313 · NETWORK SECURITY LEARNING HUB</div></div>
+</div><div>إعداد تعليمي للمذاكرة والتدريب — Tanta University</div><div style="margin-top:9px"><a href="https://www.youtube.com/channel/UCPDiJfqsEA3Z6h_omiqhSbQ" target="_blank" rel="noopener noreferrer">اشترك في قناة YouTube</a></div></footer>
+<script>
+const parts = [
+["Part 1: Security Concepts and Attacks",[
+[1,"Differentiate between a security attack, a security service, and a security mechanism, as defined in the X.800 architecture.","A security attack is any action that compromises the security of information (e.g. eavesdropping). A security service is a function that improves security and counters attacks (e.g. confidentiality, authentication). A security mechanism is a technique that implements a service (e.g. encipherment, digital signatures, access-control lists).",
+`السؤال يطلب التمييز بين ثلاثة مصطلحات مترابطة في معمارية X.800. تخيّل أن عندنا نظامًا يحتوي على بيانات مهمة:
+<ul><li><b>Security Attack — هجوم أمني:</b> الفعل الذي يحاول كسر الحماية، مثل شخص يتنصّت على الرسائل.</li><li><b>Security Service — خدمة أمنية:</b> الحماية التي نريد توفيرها، مثل السرية أو التأكد من هوية المستخدم.</li><li><b>Security Mechanism — آلية أمنية:</b> الأداة أو الطريقة التي تنفّذ الخدمة، مثل التشفير أو التوقيع الرقمي أو قوائم التحكم في الوصول.</li></ul>
+<h4>طريقة التمييز في الامتحان</h4><ol class="steps"><li>اسأل: هل الكلمة تصف فعلًا ضارًا؟ إذن Attack.</li><li>هل تصف هدف الحماية أو الوظيفة المطلوبة؟ إذن Service.</li><li>هل تصف تقنية تنفّذ الحماية؟ إذن Mechanism.</li></ol>
+<b>مثال مترابط:</b> متطفل يقرأ رسالة = Attack، منع الآخرين من قراءتها = Confidentiality Service، تشفير الرسالة = Mechanism.
+<div class="note">احفظها: Attack = المشكلة، Service = الحماية المطلوبة، Mechanism = وسيلة تنفيذ الحماية.</div>`],
+[2,"Define the three components of the CIA triad, giving one simple example of each.","Confidentiality: information is disclosed only to authorized users (e.g. encrypting student grades so only staff can read them). Integrity: information is not altered by unauthorized parties (e.g. a bank transfer amount cannot be changed in transit). Availability: systems and data are accessible to authorized users when needed (e.g. the university portal stays online during registration).",
+`CIA Triad هو نموذج يحدد ثلاثة أهداف أساسية لأمن المعلومات:
+<ul><li><b>Confidentiality — السرية:</b> الشخص المصرّح له فقط يستطيع رؤية البيانات. مثال: تشفير درجات الطلاب حتى لا يقرأها إلا الموظفون المخوّلون.</li><li><b>Integrity — السلامة/التكامل:</b> البيانات تظل صحيحة ولا يغيّرها شخص غير مصرح له. مثال: ألا يتغير مبلغ التحويل البنكي أثناء الإرسال.</li><li><b>Availability — الإتاحة:</b> النظام والبيانات يكونان متاحين للمستخدم المصرّح له وقت الحاجة. مثال: استمرار عمل بوابة الجامعة وقت التسجيل.</li></ul>
+<h4>كيف تحدد العنصر من المثال؟</h4><ol class="steps"><li>لو المشكلة أن شخصًا غير مسموح له قرأ البيانات → Confidentiality.</li><li>لو المشكلة أن البيانات تغيّرت أو تلفت دون إذن → Integrity.</li><li>لو المشكلة أن المستخدم لا يستطيع الوصول للخدمة → Availability.</li></ol>
+<div class="note">اختصار للحفظ: C = من يستطيع القراءة؟ I = هل البيانات صحيحة؟ A = هل الخدمة تعمل ويمكن الوصول إليها؟</div>`],
+[3,"What is a zero-day vulnerability?","A vulnerability that is unknown to the software vendor, so no patch exists when attackers start to exploit it.",
+`Zero-day vulnerability هي ثغرة لا يكون مطوّر البرنامج أو الشركة المصنّعة على علم بها وقت بدء استغلال المهاجمين لها. لذلك لا يكون هناك تحديث إصلاحي (Patch) جاهز وقت الهجوم.
+<h4>فهم المصطلح</h4><ol class="steps"><li>توجد نقطة ضعف داخل برنامج.</li><li>الشركة لم تكتشفها أو لم تعالجها بعد.</li><li>يستغلها مهاجم قبل توافر إصلاح رسمي.</li></ol>
+<b>لماذا اسمها Zero-day؟</b> لأن المطوّر لم يكن لديه وقت فعلي لإصدار تصحيح قبل الاستغلال؛ أي إن أيام الحماية المتاحة قبل الهجوم تساوي صفرًا تقريبًا.
+<div class="note">في الإجابة ركّز على عبارتين: Unknown to the vendor + No patch exists.</div>`],
+[4,"Differentiate between a threat, a vulnerability, and a risk, giving a simple example.","A vulnerability is a weakness in a system (e.g. an unpatched web server). A threat is a potential danger that could exploit that weakness (e.g. an attacker scanning for unpatched servers). Risk is the likelihood and impact of the threat exploiting the vulnerability (e.g. a high chance of the server being hacked and customer data leaked).",
+`الثلاثة مصطلحات يشرحون سلسلة الخطر:
+<ul><li><b>Vulnerability — ثغرة/نقطة ضعف:</b> ضعف موجود بالفعل في النظام، مثل خادم ويب لم يتم تحديثه.</li><li><b>Threat — تهديد:</b> شيء أو جهة يمكن أن تستغل الضعف، مثل مهاجم يبحث عن الخوادم غير المحدّثة.</li><li><b>Risk — مخاطرة:</b> احتمال حدوث الضرر وحجم تأثيره إذا استغل التهديد الثغرة.</li></ul>
+<h4>الخطوات لفهم المثال</h4><ol class="steps"><li>حدد الضعف الموجود في النظام: خادم غير محدّث = Vulnerability.</li><li>حدد ما قد يستغل هذا الضعف: مهاجم = Threat.</li><li>قدّر فرصة الاستغلال والنتيجة: اختراق وتسريب بيانات العملاء = Risk.</li></ol>
+<div class="note">لا تخلط بين Threat وRisk: التهديد هو مصدر الخطر المحتمل، أما المخاطرة فتجمع احتمال وقوعه وتأثيره.</div>`],
+[5,"List the five security services defined by the X.800 architecture.","Authentication, access control, data confidentiality, data integrity, and non-repudiation.",
+`المطلوب تعداد خمس خدمات أمنية في X.800، وليس شرح آليات تنفيذها:
+<ol class="steps"><li><b>Authentication — المصادقة:</b> التأكد من هوية الطرف أو مصدر الرسالة.</li><li><b>Access Control — التحكم في الوصول:</b> تحديد من يُسمح له باستخدام مورد أو تنفيذ عملية.</li><li><b>Data Confidentiality — سرية البيانات:</b> منع كشف البيانات لغير المصرح لهم.</li><li><b>Data Integrity — سلامة البيانات:</b> اكتشاف أو منع التعديل غير المصرح به.</li><li><b>Non-repudiation — عدم التنصّل:</b> توفير دليل يمنع طرفًا من إنكار قيامه بإرسال رسالة أو تنفيذ فعل.</li></ol>
+<div class="note">للحفظ، اكتب الخمسة بالإنجليزي كما هي؛ السؤال يقول List، لذلك لا تنسَ أي عنصر.</div>`],
+[6,"Differentiate between a passive attack and an active attack, giving one example of each.","A passive attack only observes or monitors communication without changing it (e.g. eavesdropping on unencrypted Wi-Fi traffic); it is hard to detect, but encryption prevents it. An active attack modifies data or creates false data (e.g. masquerade, replay, modification of messages, denial of service); it is hard to prevent, so defenses focus on detection and recovery.",
+`الفرق الأساسي هو: هل المهاجم يكتفي بالمراقبة أم يتدخل في الاتصال؟
+<ul><li><b>Passive Attack — هجوم سلبي:</b> يراقب أو يقرأ الاتصال دون تغيير الرسائل. مثال: التنصت على Wi-Fi غير مشفّر. غالبًا يصعب اكتشافه لأن البيانات لم تتغير.</li><li><b>Active Attack — هجوم نشط:</b> يغيّر البيانات أو يرسل بيانات مزيفة أو يعطّل الخدمة. أمثلة: Masquerade وReplay وMessage Modification وDoS.</li></ul>
+<h4>خطوات المقارنة</h4><ol class="steps"><li>إذا كان الفعل مجرد مشاهدة أو التقاط بيانات → Passive.</li><li>إذا كان فيه تعديل أو تزوير أو تعطيل → Active.</li><li>الدفاع ضد السلبي يعتمد على منع الاطلاع مثل التشفير؛ أما النشط فيحتاج منعًا وكشفًا واستجابة واستعادة.</li></ol>
+<div class="note">كلمة مفتاحية: Passive = Observe. Active = Modify / Inject / Disrupt.</div>`],
+[7,"What is a denial-of-service (DoS) attack, and which component of the CIA triad does it target?","An attack that prevents legitimate users from using a system or service, for example by flooding a server with traffic. It targets availability.",
+`DoS اختصار Denial of Service، أي حجب الخدمة. المهاجم يجعل النظام غير قادر على خدمة المستخدمين الحقيقيين، مثل إغراق الخادم بطلبات كثيرة حتى لا يستطيع الاستجابة للطلبات الطبيعية.
+<h4>طريقة الحل</h4><ol class="steps"><li>لاحظ أن السؤال يتحدث عن منع المستخدم من استخدام الخدمة.</li><li>هذا ليس كشفًا للبيانات ولا تغييرًا لها؛ المشكلة هي عدم القدرة على الوصول.</li><li>إذن العنصر المستهدف من CIA هو <b>Availability</b>.</li></ol>
+<div class="note">لو رأيت في السؤال كلمات مثل unavailable أو service disruption أو flooding، فكّر مباشرة في Availability.</div>`],
+[8,"List four types of active attacks and briefly explain each one.","Masquerade: pretending to be another entity. Replay: capturing a valid message and retransmitting it later. Modification of messages: altering, delaying, or reordering a message. Denial of service: preventing the normal use of a system or network.",
+`الأنواع الأربعة للهجمات النشطة:
+<ol class="steps"><li><b>Masquerade — انتحال الهوية:</b> المهاجم يتظاهر بأنه مستخدم أو جهة أخرى.</li><li><b>Replay — إعادة الإرسال:</b> يلتقط رسالة صحيحة ثم يعيد إرسالها لاحقًا دون إذن.</li><li><b>Modification of Messages — تعديل الرسائل:</b> يغيّر محتوى الرسالة أو يؤخرها أو يغيّر ترتيبها.</li><li><b>Denial of Service — حجب الخدمة:</b> يمنع الاستخدام الطبيعي للنظام أو الشبكة.</li></ol>
+<h4>تمييز سريع</h4><ul><li>التظاهر بشخص آخر = Masquerade.</li><li>إرسال نفس الرسالة مرة أخرى = Replay.</li><li>تغيير أو تأخير محتوى الرسالة = Modification.</li><li>تعطيل الخدمة = DoS.</li></ul>
+<div class="note">السؤال يقول List four، فاذكر الاسم والتعريف المختصر لكل نوع.</div>`]
+]],
+["Part 2: Classical Encryption Techniques",[
+[9,"Encrypt the plaintext MEETATDAWN using the rail fence cipher with three rails.","Write the letters in a zigzag across three rails. Rail 1: M, A, W. Rail 2: E, T, T, A, N. Rail 3: E, D. Reading rail by rail gives the ciphertext MAWETTANED.",
+`Rail Fence Cipher هو تشفير تبديل (Transposition): لا يغيّر الحروف نفسها، بل يغيّر ترتيبها. لدينا النص MEETATDAWN وثلاثة أسطر (Rails).
+<h4>الخطوة 1: اكتب الحروف بالتتابع بشكل متعرّج</h4>
+<div class="formula">Rail 1: M . . . A . . . W .<br>Rail 2: . E . T . T . A . N<br>Rail 3: . . E . . . D . . .</div>
+<h4>الخطوة 2: اقرأ كل سطر من اليسار إلى اليمين</h4><ol class="steps"><li>Rail 1 يحتوي: M A W → MAW.</li><li>Rail 2 يحتوي: E T T A N → ETTAN.</li><li>Rail 3 يحتوي: E D → ED.</li></ol>
+<h4>الخطوة 3: اجمع نتائج الأسطر</h4><div class="formula">MAW + ETTAN + ED = MAWETTANED</div>
+<b>الناتج النهائي:</b> MAWETTANED.
+<div class="note">مهم: في التشفير نكتب Zigzag أولًا، ثم نقرأ Rail by Rail. لا تقرأ بشكل متعرّج عند استخراج Ciphertext.</div>`],
+[10,"Encrypt the word HELLO using a Caesar cipher with a shift of 3, then decrypt the result to recover HELLO.","Rule: C = (P + 3) mod 26. H(7) → K(10), E(4) → H(7), L(11) → O(14), L(11) → O(14), O(14) → R(17). Ciphertext: KHOOR. Decryption uses P = (C − 3) mod 26: K → H, H → E, O → L, O → L, R → O, giving HELLO.",
+`Caesar Cipher يستبدل كل حرف بالحرف الذي يبعد عنه 3 أماكن للأمام. نعتمد ترقيم الحروف من A=0 إلى Z=25.
+<h4>أولًا: التشفير Encryption</h4>
+<div class="formula">C = (P + 3) mod 26</div>
+<ol class="steps"><li>H رقمه 7؛ 7+3=10 → K.</li><li>E رقمه 4؛ 4+3=7 → H.</li><li>L رقمه 11؛ 11+3=14 → O.</li><li>الحرف L الثاني يعطي O أيضًا.</li><li>O رقمه 14؛ 14+3=17 → R.</li></ol>
+<div class="formula">HELLO → KHOOR</div>
+<h4>ثانيًا: فك التشفير Decryption</h4>
+<div class="formula">P = (C − 3) mod 26</div>
+<ol class="steps"><li>K نرجع 3 حروف → H.</li><li>H نرجع 3 حروف → E.</li><li>O نرجع 3 حروف → L.</li><li>O → L.</li><li>R → O.</li></ol>
+<div class="formula">KHOOR → HELLO</div>
+<div class="note">لو تجاوز الجمع Z نستخدم mod 26 للرجوع إلى بداية الأبجدية. في فك التشفير نطرح مقدار الإزاحة بدل جمعه.</div>`],
+[11,"State Kerckhoffs's principle and explain why it is important.","A cryptosystem should remain secure even if everything about it, except the key, is public. Security therefore rests on the secrecy of the key alone; public algorithms can be studied and tested by experts, and leaking the design does not break the system.",
+`مبدأ Kerckhoffs يقول إن نظام التشفير يجب أن يظل آمنًا حتى لو عرف الجميع تفاصيل تصميمه وخوارزميته، بشرط أن يظل المفتاح (Key) سريًا.
+<h4>لماذا المبدأ مهم؟</h4><ol class="steps"><li>الخوارزمية يمكن نشرها وفحصها من الخبراء.</li><li>هذا يسمح باكتشاف نقاط الضعف وتحسين النظام.</li><li>إذا انكشف تصميم النظام فلا ينهار الأمان؛ لأن السر الحقيقي هو المفتاح.</li></ol>
+<div class="note">الجملة الأساسية للحفظ: Everything may be public except the key.</div>`],
+[12,"Using the Playfair key square below (keyword MONARCHY), encrypt the digraph HS. State which rule (same row, same column, or rectangle) applies.","H is in row 2, column 2 and S is in row 4, column 4. They share neither a row nor a column, so the rectangle rule applies: each letter is replaced by the letter in its own row and in the other letter’s column. H → B and S → P. Ciphertext: BP.",
+`لدينا مربع Playfair بالمفتاح MONARCHY:
+<div class="formula">M  O  N  A  R<br>C  H  Y  B  D<br>E  F  G  I  K<br>L  P  Q  S  T<br>U  V  W  X  Z</div>
+نريد تشفير الزوج HS.
+<h4>الخطوة 1: حدد موقع كل حرف</h4><ul><li>H في الصف الثاني، العمود الثاني.</li><li>S في الصف الرابع، العمود الرابع.</li></ul>
+<h4>الخطوة 2: اختر القاعدة</h4>الحرفان ليسا في الصف نفسه، وليسا في العمود نفسه؛ إذن نستخدم <b>Rectangle Rule</b>.
+<h4>الخطوة 3: طبّق قاعدة المستطيل</h4><ol class="steps"><li>H يستبدل بالحرف الموجود في صف H وعمود S: هذا الحرف B.</li><li>S يستبدل بالحرف الموجود في صف S وعمود H: هذا الحرف P.</li></ol>
+<div class="formula">HS → BP</div>
+<div class="note">قاعدة Playfair: نفس الصف = خذ الحرف الذي على اليمين؛ نفس العمود = خذ الحرف الذي أسفل؛ مستطيل = خذ زاوية المستطيل في صف كل حرف وعمود الحرف الآخر.</div>`],
+[13,"Why is the monoalphabetic substitution cipher not secure in practice, although its key space is very large (26!)?","Each plaintext letter always maps to the same ciphertext letter, so the cipher keeps the letter-frequency pattern of the language. Frequency analysis matches the most common ciphertext letters with common letters such as E, T, and A, and breaks the cipher without trying all 26! keys.",
+`صحيح أن عدد المفاتيح الممكنة 26! كبير جدًا، لكن المشكلة أن كل حرف من النص الأصلي يتحول دائمًا إلى نفس حرف التشفير.
+<h4>كيف يُكسر؟</h4><ol class="steps"><li>اللغة الطبيعية لها تكرارات معروفة؛ مثلًا بعض الحروف تظهر أكثر من غيرها.</li><li>التشفير الأحادي يحافظ على نمط تكرار الحروف، حتى لو غيّر شكلها.</li><li>المهاجم يحسب أكثر الحروف تكرارًا في Ciphertext.</li><li>يقارنها بالحروف الشائعة في اللغة مثل E وT وA، ثم يستنتج الاستبدالات.</li></ol>
+<div class="note">الفكرة: كبر Key Space لا يكفي إذا كان التشفير يسرّب نمطًا إحصائيًا يمكن تحليله.</div>`],
+[14,"Compare substitution and transposition techniques.","Substitution replaces each plaintext letter with another letter or symbol (e.g. Caesar, Playfair), so the letters change. Transposition keeps the same letters but rearranges their order (e.g. rail fence), so the letter frequencies of the language stay the same.",
+`الفرق في نوع التغيير الذي يحدث للنص:
+<ul><li><b>Substitution — الاستبدال:</b> نغيّر الحروف نفسها إلى حروف أو رموز أخرى. مثال: Caesar وPlayfair.</li><li><b>Transposition — التبديل/إعادة الترتيب:</b> نحتفظ بالحروف نفسها لكن نغيّر أماكنها. مثال: Rail Fence.</li></ul>
+<h4>مثال توضيحي</h4><p>لو النص ABCD:</p><div class="formula">Substitution: ABCD → XYZQ<br>Transposition: ABCD → ACBD</div>
+في الاستبدال تتغير هوية الحروف، أما في التبديل فتظل مجموعة الحروف نفسها موجودة لكن بترتيب مختلف.
+<div class="note">تذكّر: Substitution = change letters. Transposition = change positions.</div>`],
+[15,"List the requirements for the one-time pad to achieve perfect secrecy.","The key must be truly random, at least as long as the message, used only once, and shared secretly between the sender and the receiver.",
+`لكي يحقق One-Time Pad السرية التامة (Perfect Secrecy)، يجب توافر أربعة شروط:
+<ol class="steps"><li><b>Truly Random:</b> المفتاح عشوائي فعلًا، وليس نمطًا يمكن توقعه.</li><li><b>At least as long as the message:</b> طول المفتاح لا يقل عن طول الرسالة.</li><li><b>Used only once:</b> لا نعيد استخدام المفتاح في رسالة أخرى.</li><li><b>Shared secretly:</b> يتم تبادل المفتاح سرًا بين المرسل والمستقبل.</li></ol>
+<div class="note">أي إخلال بشرط من هذه الشروط يزيل ضمان Perfect Secrecy الذي يقدمه One-Time Pad نظريًا.</div>`],
+[16,"Define the following terms: plaintext, ciphertext, key, encryption, and decryption.","Plaintext: the original readable message. Ciphertext: the scrambled, unreadable message produced by encryption. Key: the secret value that controls encryption and decryption. Encryption: converting plaintext into ciphertext using the key. Decryption: converting ciphertext back into plaintext using the key.",
+`هذه خمسة مصطلحات أساسية في أي نظام تشفير:
+<ul><li><b>Plaintext:</b> الرسالة الأصلية المقروءة قبل التشفير.</li><li><b>Ciphertext:</b> النص الناتج بعد التشفير ويكون غير مفهوم دون الطريقة والمفتاح المناسبين.</li><li><b>Key:</b> القيمة التي تتحكم في عملية التشفير وفك التشفير.</li><li><b>Encryption:</b> تحويل Plaintext إلى Ciphertext.</li><li><b>Decryption:</b> إعادة Ciphertext إلى Plaintext.</li></ul>
+<div class="formula">Plaintext + Key → Encryption → Ciphertext<br>Ciphertext + Key → Decryption → Plaintext</div>
+<div class="note">احفظ اتجاه السهمين؛ كثيرًا ما يأتي السؤال بصيغة تعريف أو ترتيب المصطلحات.</div>`]
+]],
+["Part 3: Fundamentals of Modern Cryptography",[
+[17,"Explain the difference between confusion and diffusion.","Confusion hides the relationship between the key and the ciphertext; it is provided by substitution (S-boxes). Diffusion spreads the influence of each plaintext bit over many ciphertext bits; it is provided by permutation or transposition (P-boxes).",
+`Confusion وDiffusion هدفان أساسيان في تصميم التشفير:
+<ul><li><b>Confusion — الإرباك:</b> يجعل العلاقة بين المفتاح وCiphertext معقدة وغير واضحة. من وسائل تحقيقه Substitution مثل S-boxes.</li><li><b>Diffusion — الانتشار:</b> ينشر تأثير كل bit من Plaintext على عدد كبير من bits في Ciphertext. من وسائله Permutation أو Transposition مثل P-boxes.</li></ul>
+<h4>تمييز سريع</h4><p>Confusion يخفي علاقة المفتاح بالناتج؛ Diffusion يوزّع أثر بيانات الإدخال على الناتج.</p>
+<div class="note">S-box غالبًا ترتبط بـ Confusion، وP-box ترتبط بـ Diffusion.</div>`],
+[18,"Encrypt the word HI with a stream cipher, where H = 01001000 and I = 01001001, and the keystream is 10110011 followed by 01010101. Then decrypt the ciphertext to recover HI.","Encryption is plaintext XOR keystream. H: 01001000 XOR 10110011 = 11111011. I: 01001001 XOR 01010101 = 00011100. Ciphertext: 11111011 00011100. Decryption XORs again with the same keystream: 11111011 XOR 10110011 = 01001000 (H); 00011100 XOR 01010101 = 01001001 (I), giving HI.",
+`المسألة تستخدم Stream Cipher، وفيها نعمل XOR بين كل byte من النص ومقابله من Keystream.
+<h4>قاعدة XOR المهمة</h4><div class="formula">0 XOR 0 = 0<br>0 XOR 1 = 1<br>1 XOR 0 = 1<br>1 XOR 1 = 0</div>
+<h4>أولًا: التشفير</h4><p>الحرف H يمثّل 01001000، ومفتاحه 10110011. نقارن كل خانة مع المقابلة لها:</p><div class="formula">  01001000<br>XOR 10110011<br>=   11111011</div>
+<p>الحرف I يمثّل 01001001، ومفتاحه 01010101:</p><div class="formula">  01001001<br>XOR 01010101<br>=   00011100</div>
+<p>إذن Ciphertext هو:</p><div class="formula">11111011 00011100</div>
+<h4>ثانيًا: فك التشفير</h4><p>خاصية XOR تقول إن تطبيق XOR بالمفتاح نفسه مرة ثانية يعيد القيمة الأصلية:</p><div class="formula">11111011 XOR 10110011 = 01001000 = H<br>00011100 XOR 01010101 = 01001001 = I</div>
+<div class="note">في Stream Cipher نستخدم XOR في الاتجاهين، ونفس Keystream يجب أن يكون متاحًا للمستقبل.</div>`],
+[19,"Differentiate between block ciphers and stream ciphers.","A block cipher encrypts fixed-size blocks of data at a time (e.g. AES with 128-bit blocks). A stream cipher encrypts data one bit or byte at a time by XOR-ing it with a keystream (e.g. RC4, ChaCha20).",
+`الاختلاف في كمية البيانات التي تعالجها الخوارزمية في كل مرة:
+<ul><li><b>Block Cipher:</b> يقسم البيانات إلى كتل ثابتة الحجم ثم يشفر كل كتلة. مثال AES الذي يستخدم كتلة 128-bit.</li><li><b>Stream Cipher:</b> يشفر البيانات تدريجيًا bit أو byte في كل مرة، عادةً بعمل XOR مع Keystream. أمثلة البنك: RC4 وChaCha20.</li></ul>
+<div class="note">Block = كتلة ثابتة الحجم. Stream = تدفق مستمر من البتات أو البايتات.</div>`],
+[20,"Using the S-box table in which inputs 0 to 15 map to 14, 4, 13, 1, 2, 15, 11, 8, 3, 10, 6, 12, 5, 9, 0, 7, encrypt the 4-bit value 5 and explain how the receiver recovers it.","Look up position 5 in the table: the output is 15 (1111), the ciphertext nibble. To decrypt, the receiver searches the table for the value 15, finds it at position 5, and recovers 5. This works because the table is a permutation: every output value appears exactly once.",
+`الجدول يعطي لكل Input من 0 إلى 15 قيمة Output مقابلة. القيم مرتبة هكذا:
+<div class="formula">Input :  0  1  2  3  4  5  6  7  8  9  10 11 12 13 14 15<br>Output: 14  4 13  1  2 15 11  8  3 10  6 12  5  9  0  7</div>
+<h4>التشفير خطوة بخطوة</h4><ol class="steps"><li>القيمة المدخلة = 5.</li><li>نذهب إلى خانة Input رقم 5، وليس الخانة الخامسة إذا بدأ العد من 1.</li><li>القيمة المقابلة لها في Output هي 15.</li><li>نحوّل 15 إلى 4-bit binary: 1111.</li></ol>
+<div class="formula">5 → 15 → 1111</div>
+<h4>فك التشفير</h4><ol class="steps"><li>نبحث عن القيمة 15 في صف Output.</li><li>نجدها عند Input رقم 5.</li><li>إذن القيمة الأصلية هي 5.</li></ol>
+<div class="note">يمكن عكس الجدول لأن كل Output يظهر مرة واحدة فقط؛ أي إن الجدول Permutation ولا توجد قيم خرج مكررة.</div>`],
+[21,"Why do real systems such as TLS use a hybrid cryptosystem?","Asymmetric cryptography solves the key-distribution problem but is slow; symmetric cryptography is fast but needs a shared key. A hybrid system uses an asymmetric method (RSA or Diffie-Hellman) once to establish a session key, then a symmetric cipher (AES) to encrypt all the data.",
+`النظام Hybrid يجمع بين نوعين لأن لكل نوع ميزة ومشكلة:
+<ul><li><b>Asymmetric:</b> يساعد في إنشاء/تبادل مفتاح جلسة دون الحاجة إلى مشاركة سر مسبق بالطريقة التقليدية، لكنه أبطأ.</li><li><b>Symmetric:</b> سريع جدًا في تشفير كميات كبيرة من البيانات، لكنه يحتاج إلى مفتاح مشترك بين الطرفين.</li></ul>
+<h4>كيف يعمل النظام الهجين؟</h4><ol class="steps"><li>يستخدم الطرفان طريقة غير متماثلة مثل RSA أو Diffie-Hellman لإنشاء Session Key أو الاتفاق عليه.</li><li>بعد امتلاك مفتاح الجلسة، يستخدمان تشفيرًا متماثلًا مثل AES.</li><li>يتم تشفير بيانات الاتصال الكثيرة باستخدام AES لأنه أسرع.</li></ol>
+<div class="note">الخلاصة: Asymmetric لتأسيس المفتاح، وSymmetric لتشفير البيانات بكفاءة.</div>`],
+[22,"How many times larger is the AES-128 key space than the 56-bit DES key space? Give your answer as a power of 2.","AES-128 has 2^128 keys and DES has 2^56 keys. 2^128 / 2^56 = 2^(128 − 56) = 2^72, so the AES-128 key space is 2^72 times larger.",
+`هذه مسألة مقارنة أحجام فضاء المفاتيح. إذا كان طول المفتاح n bits، فإن عدد المفاتيح الممكنة = 2^n.
+<h4>الخطوة 1: اكتب عدد مفاتيح كل خوارزمية</h4><div class="formula">AES-128 = 2^128<br>DES-56 = 2^56</div>
+<h4>الخطوة 2: احسب النسبة</h4><div class="formula">2^128 ÷ 2^56</div>
+<h4>الخطوة 3: عند قسمة قوتين لهما الأساس نفسه نطرح الأسس</h4><div class="formula">2^(128 − 56) = 2^72</div>
+<b>الإجابة:</b> فضاء مفاتيح AES-128 أكبر بمقدار 2^72 مرة.
+<div class="note">قاعدة الأسس: عند القسمة نطرح الأسس، وعند الضرب نجمعها.</div>`],
+[23,"Differentiate between a true random number generator (TRNG) and a pseudo-random number generator (PRNG).","A TRNG takes randomness from an unpredictable physical process (e.g. thermal noise) and is non-deterministic but often slower. A PRNG uses a deterministic algorithm to expand a short random seed into a long random-looking sequence; a cryptographically secure PRNG stays unpredictable even after part of its output is observed.",
+`<b>TRNG</b> يعتمد على مصدر فيزيائي غير متوقع مثل الضوضاء الحرارية؛ لذلك لا تكون نتائجه ناتجة عن خوارزمية حتمية، لكنه قد يكون أبطأ.
+<br><b>PRNG</b> يستخدم خوارزمية تبدأ من قيمة أولية تسمى Seed، وتولّد سلسلة تبدو عشوائية. إذا عُرف الـSeed والخوارزمية فقد يمكن إعادة إنتاج السلسلة.
+<h4>مقارنة سريعة</h4><ul><li>مصدر العشوائية: TRNG عملية فيزيائية؛ PRNG خوارزمية وSeed.</li><li>الحتمية: TRNG غير حتمي؛ PRNG حتمي.</li><li>السرعة: TRNG غالبًا أبطأ؛ PRNG عادة أسرع.</li></ul>
+<div class="note">CSPRNG هو PRNG مصمم بحيث يحافظ على عدم إمكانية التنبؤ بمخرجاته في السياق الأمني.</div>`],
+[24,"Differentiate between symmetric and asymmetric cryptography, giving one example algorithm of each.","Symmetric cryptography uses one shared secret key for both encryption and decryption; it is fast but has a key-distribution problem (e.g. AES, DES). Asymmetric cryptography uses a related key pair, a public key to encrypt and a private key to decrypt; it solves key distribution but is slower (e.g. RSA).",
+`<b>Symmetric Cryptography:</b> يستخدم الطرفان نفس المفتاح السري للتشفير وفك التشفير. سريع، لكن يجب توصيل المفتاح للطرف الآخر بطريقة آمنة. أمثلة: AES وDES.
+<br><b>Asymmetric Cryptography:</b> يستخدم زوج مفاتيح مرتبطًا: Public Key وPrivate Key. في المثال الدراسي، العام للتشفير والخاص لفك التشفير. أبطأ من المتماثل، لكنه يعالج مشكلة توزيع المفتاح. مثال: RSA.
+<h4>طريقة المقارنة</h4><ol class="steps"><li>مفتاح واحد مشترك → Symmetric.</li><li>زوج مفاتيح عام/خاص → Asymmetric.</li><li>الأسرع عادةً لتشفير البيانات الكبيرة → Symmetric.</li><li>مثال Symmetric: AES؛ مثال Asymmetric: RSA.</li></ol>
+<div class="note">لا تخلط بين Diffie-Hellman وRSA: Diffie-Hellman يُستخدم للاتفاق على سر مشترك، وليس لتشفير الرسائل مباشرة.</div>`]
+]],
+["Part 4: Symmetric Cryptography — DES and AES",[
+[25,"Explain the basic idea of the Feistel structure used in DES.","The block is split into a left half L and a right half R. In each round: L(i) = R(i−1) and R(i) = L(i−1) XOR F(R(i−1), K(i)). Decryption uses the same structure with the round keys in reverse order, so the round function F does not need to be invertible. DES uses 16 rounds.",
+`Feistel Structure هي طريقة بناء DES. نقسم كتلة البيانات إلى نصفين: Left (L) وRight (R)، ثم نكرر جولات التشفير.
+<h4>ما الذي يحدث في كل Round؟</h4><div class="formula">L(i) = R(i−1)<br>R(i) = L(i−1) XOR F(R(i−1), K(i))</div>
+<ol class="steps"><li>النصف الأيسر الجديد يأخذ قيمة النصف الأيمن القديم.</li><li>نأخذ النصف الأيمن القديم وندخله إلى الدالة F مع مفتاح الجولة K(i).</li><li>نأخذ ناتج F ونعمل XOR مع النصف الأيسر القديم للحصول على النصف الأيمن الجديد.</li><li>تتكرر العملية 16 جولة في DES.</li></ol>
+<h4>لماذا يسهل فك التشفير؟</h4>نستخدم البنية نفسها، لكن مفاتيح الجولات بترتيب عكسي. لذلك لا يشترط أن تكون F قابلة للعكس.
+<div class="note">احفظ معادلتَي L وR، وتذكّر أن DES يستخدم 16 rounds.</div>`],
+[26,"Compare DES and AES in terms of block size, key size, and number of rounds.","Block size: DES 64 bits; AES 128 bits. Key size: DES 56 bits (64 with parity bits); AES 128, 192, or 256 bits. Rounds: DES 16; AES 10, 12, or 14, depending on the key size.",
+`السؤال مقارنة مباشرة في ثلاثة عناصر:
+<table style="width:100%;border-collapse:collapse;text-align:center"><tr style="background:#eaf0f8"><th style="padding:8px">العنصر</th><th>DES</th><th>AES</th></tr><tr><td>Block size</td><td>64 bits</td><td>128 bits</td></tr><tr><td>Key size</td><td>56 bits (64 مع parity)</td><td>128 / 192 / 256 bits</td></tr><tr><td>Rounds</td><td>16</td><td>10 / 12 / 14</td></tr></table>
+<h4>طريقة تذكر الأرقام</h4><ol class="steps"><li>DES: كتلة 64، مفتاح فعلي 56، جولات 16.</li><li>AES: كتلة 128 دائمًا، المفتاح قد يكون 128 أو 192 أو 256.</li><li>عدد جولات AES يتغير مع طول المفتاح: 10 ثم 12 ثم 14.</li></ol>
+<div class="note">ملحوظة: DES يحتوي 64 bit مخزّنة للمفتاح مع 8 parity bits، لكن طول المفتاح الأمني الفعلي 56 bit.</div>`],
+[27,"The rows of a 4×4 AES state are shown below. Apply the ShiftRows transformation and write the resulting state.","Row 0 is not shifted: 21 25 29 33. Row 1 shifts left by 1: 26 30 34 22. Row 2 shifts left by 2: 31 35 23 27. Row 3 shifts left by 3: 36 24 28 32.",
+`في ShiftRows داخل AES، نحرّك كل صف إلى اليسار بمقدار رقم الصف:
+<div class="formula">Original State<br>Row 0: 21  25  29  33<br>Row 1: 22  26  30  34<br>Row 2: 23  27  31  35<br>Row 3: 24  28  32  36</div>
+<h4>خطوات التحويل</h4><ol class="steps"><li><b>Row 0:</b> لا يتحرك (0 positions) → 21 25 29 33.</li><li><b>Row 1:</b> تحريك يسار خانة واحدة؛ أول عنصر ينتقل إلى النهاية → 26 30 34 22.</li><li><b>Row 2:</b> تحريك يسار خانتين → 31 35 23 27.</li><li><b>Row 3:</b> تحريك يسار ثلاث خانات → 36 24 28 32.</li></ol>
+<div class="formula">Result<br>21  25  29  33<br>26  30  34  22<br>31  35  23  27<br>36  24  28  32</div>
+<div class="note">قاعدة الحفظ: الصف رقم 0 لا يتحرك، الصف 1 يتحرك 1، الصف 2 يتحرك 2، الصف 3 يتحرك 3، وكل الحركة لليسار.</div>`],
+[28,"Why was Triple DES (3DES) introduced, and what is its effective security?","DES's 56-bit key became too short: in 1998 a special machine searched the whole DES key space in under three days. 3DES applies DES three times with two or three keys; because of the meet-in-the-middle attack, its effective security is about 112 bits.",
+`تم تقديم 3DES لأن مفتاح DES الفعلي 56-bit أصبح قصيرًا ويمكن البحث في فضائه بقوة حوسبة مناسبة.
+<h4>الفكرة</h4><ol class="steps"><li>بدل تطبيق DES مرة واحدة، يطبّق 3DES عملية DES ثلاث مرات.</li><li>يمكن استخدام مفتاحين أو ثلاثة مفاتيح بحسب النسخة.</li><li>رغم زيادة الطول الاسمي للمفاتيح، فإن Meet-in-the-Middle Attack يقلل الأمان الفعلي.</li></ol>
+<b>الإجابة المطلوبة:</b> الأمان الفعلي يقارب 112 bits.
+<div class="note">لا تكتب أن الأمان الفعلي 168-bit؛ إجابة البنك تحدده بحوالي 112-bit بسبب هجوم Meet-in-the-Middle.</div>`],
+[29,"List the four transformations used in an AES round.","SubBytes, ShiftRows, MixColumns, and AddRoundKey. The final round omits MixColumns.",
+`تحويلات جولة AES الأساسية أربعة:
+<ol class="steps"><li><b>SubBytes:</b> استبدال كل byte باستخدام S-box.</li><li><b>ShiftRows:</b> تدوير صفوف مصفوفة الحالة إلى اليسار.</li><li><b>MixColumns:</b> خلط/تحويل القيم داخل الأعمدة.</li><li><b>AddRoundKey:</b> دمج الحالة مع مفتاح الجولة باستخدام XOR.</li></ol>
+<div class="note">استثناء مهم: الجولة الأخيرة Final Round لا تحتوي على MixColumns.</div>`],
+[30,"Explain the weakness of ECB mode, and explain how CBC mode solves it.","In ECB mode, identical plaintext blocks always give identical ciphertext blocks, so patterns in the data (such as an image) stay visible. CBC XORs each plaintext block with the previous ciphertext block (the first block with a random IV) before encryption, so identical blocks give different ciphertext and the patterns are hidden.",
+`<b>ECB Mode:</b> كل كتلة Plaintext تُشفّر بصورة مستقلة. لذلك إذا تكررت كتلة plaintext نفسها، ينتج ciphertext نفسه، وقد تظهر أنماط البيانات.
+<br><b>CBC Mode:</b> قبل تشفير كل كتلة، نعمل XOR بينها وبين كتلة Ciphertext السابقة. أما الكتلة الأولى فتُدمج مع IV.
+<h4>خطوات الفكرة في CBC</h4><ol class="steps"><li>الكتلة الأولى: Plaintext block XOR IV، ثم تشفير.</li><li>الكتلة الثانية: Plaintext block XOR Ciphertext block السابقة، ثم تشفير.</li><li>تتكرر العملية لباقي الكتل.</li></ol>
+<div class="formula">C1 = E(P1 XOR IV)<br>C2 = E(P2 XOR C1)</div>
+<div class="note">الفرق الجوهري: ECB لا يربط الكتل ببعضها؛ CBC يربط كل كتلة بالكتلة المشفرة السابقة، فيخفي تكرار الأنماط.</div>`],
+[31,"How many rounds does AES use with 128-bit, 192-bit, and 256-bit keys?","AES-128 uses 10 rounds, AES-192 uses 12 rounds, and AES-256 uses 14 rounds.",
+`المطلوب ربط طول المفتاح بعدد الجولات:
+<ul><li>AES-128 → 10 rounds.</li><li>AES-192 → 12 rounds.</li><li>AES-256 → 14 rounds.</li></ul>
+<div class="note">احفظها بالترتيب: 128/10، 192/12، 256/14. كلما زاد طول المفتاح زاد عدد الجولات.</div>`],
+[32,"What is the role of the Initialization Vector (IV) in CBC mode?","The first plaintext block is XORed with the IV before it is encrypted. A random IV makes the encryption of the same message under the same key produce a different ciphertext each time.",
+`IV اختصار Initialization Vector، وهو قيمة تستخدم مع أول كتلة في CBC قبل التشفير.
+<h4>الخطوات</h4><ol class="steps"><li>نأخذ أول Plaintext Block.</li><li>نعمل XOR بينها وبين IV.</li><li>نشفّر الناتج بالمفتاح.</li></ol>
+<div class="formula">C1 = E(P1 XOR IV)</div>
+إذا استخدمنا IV عشوائيًا مختلفًا، فإن الرسالة نفسها تحت المفتاح نفسه يمكن أن تنتج Ciphertext مختلفًا في كل مرة، وهذا يساعد على إخفاء الأنماط.
+<div class="note">IV ليس بديلًا عن المفتاح السري؛ دوره تهيئة بداية سلسلة CBC.</div>`]
+]],
+["Part 5: Asymmetric Cryptography — RSA and Diffie-Hellman",[
+[33,"On which hard mathematical problem does the security of RSA rest, and on which does the security of Diffie-Hellman rest?","RSA rests on the difficulty of factoring a large modulus n into its prime factors p and q. Diffie-Hellman rests on the difficulty of the discrete logarithm problem.",
+`السؤال يختبر ربط كل خوارزمية بالمشكلة الرياضية:
+<ul><li><b>RSA:</b> صعوبة تحليل العدد الكبير n إلى عوامله الأولية p وq (Integer Factorization).</li><li><b>Diffie-Hellman:</b> صعوبة مسألة اللوغاريتم المتقطع (Discrete Logarithm Problem).</li></ul>
+<div class="note">احفظ الربط: RSA = Factoring، وDiffie-Hellman = Discrete Logarithm.</div>`],
+[34,"Using the primes p = 5 and q = 11 and the public exponent e = 7: (a) compute n, φ(n), and the private exponent d; (b) write the public key and the private key, then encrypt the message M = 2.","(a) n = 5 × 11 = 55. φ(n) = 4 × 10 = 40. gcd(7, 40) = 1. d satisfies 7d ≡ 1 (mod 40): 7 × 23 = 161 = 4 × 40 + 1, so d = 23. (b) Public key (e, n) = (7, 55); private key (d, n) = (23, 55). C = 2^7 mod 55 = 128 mod 55 = 18.",
+`هذه مسألة RSA كاملة. المعطيات: p=5 وq=11 وe=7 والرسالة M=2.
+<h4>الخطوة 1: احسب n</h4><div class="formula">n = p × q = 5 × 11 = 55</div>
+<h4>الخطوة 2: احسب Euler's Totient φ(n)</h4><div class="formula">φ(n) = (p−1)(q−1) = 4 × 10 = 40</div>
+<h4>الخطوة 3: تأكد أن e مناسب</h4><div class="formula">gcd(7,40) = 1</div>أي أن 7 و40 لا يوجد بينهما قاسم مشترك أكبر من 1، وهذا يحقق الشرط.
+<h4>الخطوة 4: أوجد d</h4>نريد عددًا d يحقق:
+<div class="formula">e × d ≡ 1 (mod φ(n))<br>7d ≡ 1 (mod 40)</div>
+نجرّب d=23: 7×23=161، و161=4×40+1؛ إذن الباقي 1، وبالتالي d=23.
+<h4>الخطوة 5: اكتب المفتاحين</h4><div class="formula">Public Key = (e,n) = (7,55)<br>Private Key = (d,n) = (23,55)</div>
+<h4>الخطوة 6: شفّر M=2</h4><div class="formula">C = M^e mod n = 2^7 mod 55<br>= 128 mod 55 = 18</div>
+<b>الإجابة النهائية:</b> n=55، φ(n)=40، d=23، المفتاح العام (7,55)، الخاص (23,55)، وCiphertext=18.
+<div class="note">في RSA لا تنسَ استخدام mod n في النهاية، وإيجاد d باعتباره المعكوس الضربي لـ e modulo φ(n).</div>`],
+[35,"List the steps of RSA key generation.","1) Choose two large primes p and q. 2) Compute n = p × q. 3) Compute φ(n) = (p − 1)(q − 1). 4) Choose e with gcd(e, φ(n)) = 1. 5) Compute d such that e × d ≡ 1 (mod φ(n)). Public key = (e, n); private key = (d, n).",
+`خطوات إنشاء مفاتيح RSA بالترتيب:
+<ol class="steps"><li>اختر عددين أوليين كبيرين p وq.</li><li>احسب n=p×q.</li><li>احسب φ(n)=(p−1)(q−1).</li><li>اختر e بحيث gcd(e,φ(n))=1.</li><li>احسب d بحيث e×d ≡ 1 (mod φ(n)).</li></ol>
+<div class="formula">Public Key = (e,n)<br>Private Key = (d,n)</div>
+<h4>معنى الخطوة الرابعة والخامسة</h4>يجب أن يكون e قابلًا لإيجاد معكوس ضربي له modulo φ(n). هذا المعكوس هو d.
+<div class="note">ترتيب الحل مهم: p,q ثم n ثم φ ثم e ثم d ثم تكوين المفتاحين.</div>`],
+[36,"Using the primes p = 3 and q = 11 and the public exponent e = 3, find the private exponent d, then encrypt the message M = 4 and decrypt the ciphertext.","n = 33 and φ(n) = 2 × 10 = 20. 3 × 7 = 21 ≡ 1 (mod 20), so d = 7. Encryption: C = 4^3 mod 33 = 64 mod 33 = 31. Decryption: M = 31^7 mod 33; 31^2 ≡ 4, 31^4 ≡ 16, 31^7 ≡ 16 × 4 × 31 = 1984 ≡ 4 (mod 33). M = 4 is recovered.",
+`المعطيات: p=3، q=11، e=3، والرسالة M=4.
+<h4>1) حساب n وφ(n)</h4><div class="formula">n = 3×11 = 33<br>φ(n) = (3−1)(11−1) = 2×10 = 20</div>
+<h4>2) إيجاد d</h4>نحتاج 3d ≡ 1 (mod 20). نلاحظ أن 3×7=21، وبقسمة 21 على 20 يكون الباقي 1؛ إذن d=7.
+<div class="formula">Private exponent d = 7</div>
+<h4>3) التشفير</h4><div class="formula">C = M^e mod n = 4^3 mod 33<br>= 64 mod 33 = 31</div>
+إذن Ciphertext=31.
+<h4>4) فك التشفير</h4><div class="formula">M = C^d mod n = 31^7 mod 33</div>
+لتسهيل الأسس الكبيرة نحسب قوى متتابعة مع أخذ باقي القسمة:
+<ol class="steps"><li>31²=961، والباقي عند القسمة على 33 هو 4؛ إذن 31² ≡ 4 (mod 33).</li><li>31⁴ ≡ 4² = 16 (mod 33).</li><li>31⁷ = 31⁴ × 31² × 31؛ لذلك الباقي = 16×4×31 = 1984، و1984 mod 33 = 4.</li></ol>
+<div class="formula">31^7 mod 33 = 4</div>
+<b>التحقق:</b> رجعنا إلى M=4، وهي الرسالة الأصلية.
+<div class="note">عند وجود أس كبير، استخدم Modular Exponentiation: احسب مربعات متتالية وخذ الباقي في كل خطوة لتسهيل الحساب.</div>`],
+[37,"In a Diffie-Hellman exchange with p = 11 and g = 2, Alice’s secret is a = 3 and Bob’s secret is b = 6. Compute A, B, and the shared secret K computed by each party.","A = 2^3 mod 11 = 8. B = 2^6 mod 11 = 64 mod 11 = 9. Alice: K = 9^3 mod 11 = 729 mod 11 = 3. Bob: K = 8^6 mod 11 = 3. Both parties compute the same shared secret K = 3.",
+`Diffie-Hellman يسمح للطرفين بالاتفاق على سر مشترك. المعطيات p=11 وg=2، وسر Alice هو a=3 وسر Bob هو b=6.
+<h4>1) Alice تحسب القيمة العامة A</h4><div class="formula">A = g^a mod p = 2^3 mod 11 = 8</div>
+<h4>2) Bob يحسب القيمة العامة B</h4><div class="formula">B = g^b mod p = 2^6 mod 11<br>= 64 mod 11 = 9</div>
+<h4>3) Alice تحسب المفتاح المشترك</h4>تستخدم B العام مع سرها a:
+<div class="formula">K_A = B^a mod p = 9^3 mod 11<br>= 729 mod 11 = 3</div>
+<h4>4) Bob يحسب المفتاح المشترك</h4>يستخدم A العام مع سره b:
+<div class="formula">K_B = A^b mod p = 8^6 mod 11 = 3</div>
+<b>النتيجة:</b> A=8، B=9، والمفتاح المشترك للطرفين K=3.
+<div class="note">السر الخاص a أو b لا يتم إرساله. كل طرف يرسل القيمة العامة فقط، ثم يحسب السر محليًا.</div>`],
+[38,"Explain how a man-in-the-middle attack works against an unauthenticated Diffie-Hellman exchange, and how it is prevented.","The attacker intercepts Alice’s and Bob’s public values and replaces them with her own, so she shares one key with Alice and another with Bob. She can then decrypt, read, and re-encrypt all the traffic. It is prevented by authenticating the public values, for example with digital certificates or digital signatures.",
+`في Diffie-Hellman غير الموثّق، يتبادل الطرفان القيم العامة دون التأكد من هوية من أرسلها. يستغل المهاجم ذلك:
+<ol class="steps"><li>Alice ترسل قيمتها العامة، لكن المهاجم يعترضها.</li><li>المهاجم يستبدل القيمة بقيمته ويرسلها إلى Bob.</li><li>وبالمثل يعترض قيمة Bob ويرسل إلى Alice قيمة عامة تخصه.</li><li>ينشأ مفتاح مشترك بين Alice والمهاجم، ومفتاح آخر بين المهاجم وBob.</li><li>يستطيع المهاجم قراءة الرسائل ثم إعادة تشفيرها وإرسالها للطرف الآخر.</li></ol>
+<h4>كيف نمنع الهجوم؟</h4>يجب توثيق (Authenticate) القيم العامة وربطها بهوية أصحابها، مثل استخدام Digital Certificates أو Digital Signatures.
+<div class="note">المشكلة ليست في إنشاء السر المشترك نفسه، بل في عدم التأكد من هوية الطرف الآخر.</div>`],
+[39,"What is the purpose of the Diffie-Hellman key exchange? Which attack is an unauthenticated Diffie-Hellman exchange vulnerable to?","Its purpose is to let two parties agree on a shared secret key over a public channel without ever sending the key itself; it does not encrypt messages. Unauthenticated Diffie-Hellman is vulnerable to the man-in-the-middle attack.",
+`الغرض من Diffie-Hellman هو تمكين طرفين من الاتفاق على مفتاح سري مشترك عبر قناة عامة، دون إرسال المفتاح السري نفسه عبر القناة.
+<h4>نقطة مهمة</h4>Diffie-Hellman لا يشفّر الرسائل بنفسه؛ وظيفته هي Key Exchange، وبعد الاتفاق على السر يمكن استخدامه كمفتاح لجلسة تشفير متماثل.
+<br>إذا لم يتم توثيق الطرفين أو القيم العامة، يكون التبادل معرضًا لهجوم <b>Man-in-the-Middle (MITM)</b>.
+<div class="note">Purpose = Agree on shared secret. Vulnerability without authentication = MITM.</div>`],
+[40,"In a Diffie-Hellman exchange with p = 23 and g = 5, Alice’s secret is a = 6 and Bob’s secret is b = 15. Compute A, B, and the shared secret K.","A = 5^6 mod 23 = 8. B = 5^15 mod 23 = 19. Alice: K = 19^6 mod 23 = 2. Bob: K = 8^15 mod 23 = 2. The shared secret is K = 2.",
+`المعطيات: p=23، g=5، سر Alice هو a=6، وسر Bob هو b=15.
+<h4>1) حساب A</h4><div class="formula">A = 5^6 mod 23 = 8</div>
+<h4>2) حساب B</h4><div class="formula">B = 5^15 mod 23 = 19</div>
+<h4>3) السر عند Alice</h4><div class="formula">K_A = B^a mod p = 19^6 mod 23 = 2</div>
+<h4>4) السر عند Bob</h4><div class="formula">K_B = A^b mod p = 8^15 mod 23 = 2</div>
+<b>الإجابة:</b> A=8، B=19، والسر المشترك K=2.
+<div class="note">في أي مسألة Diffie-Hellman: احسب A=g^a mod p، ثم B=g^b mod p، ثم K عند Alice = B^a mod p وعند Bob = A^b mod p.</div>`]
+]],
+["Part 6: Hash Functions",[
+[41,"What is the avalanche effect?","A small change in the input (even a single bit) changes about half of the output bits in an unpredictable way, so similar inputs give completely different digests.",
+`Avalanche Effect خاصية في خوارزميات التشفير والـHash: تغيير صغير جدًا في الإدخال، حتى bit واحد، يؤدي إلى تغيّر كبير وغير متوقع في الناتج، وغالبًا يتغير نحو نصف bits الناتج.
+<h4>مثال الفكرة</h4><p>لو أدخلنا كلمة ثم غيّرنا حرفًا واحدًا فقط، يجب ألا يكون الـDigest الجديد قريبًا من القديم؛ بل يظهر مختلفًا بشكل كبير.</p>
+<div class="note">الهدف هو منع المهاجم من استنتاج العلاقة بين تغيير بسيط في الإدخال والتغيير في الناتج.</div>`],
+[42,"Define a cryptographic hash function and list its three security properties.","A cryptographic hash function maps an input of any length to a fixed-length output (digest); it is easy to compute and cannot be reversed. Its properties are preimage resistance, second-preimage resistance, and collision resistance.",
+`Cryptographic Hash Function تأخذ بيانات بأي طول وتحولها إلى ناتج ثابت الطول يسمى Digest.
+<h4>الخصائص الأمنية الثلاث</h4><ol class="steps"><li><b>Preimage Resistance:</b> إذا عرفت الـDigest، يصعب أن تجد رسالة أصلية تعطي هذا الناتج.</li><li><b>Second-Preimage Resistance:</b> إذا عرفت رسالة معينة، يصعب أن تجد رسالة مختلفة لها نفس الـDigest.</li><li><b>Collision Resistance:</b> يصعب أن تجد أي رسالتين مختلفتين لهما نفس الـDigest.</li></ol>
+<div class="note">فرّق بين الثانية والثالثة: Second-preimage تبدأ برسالة محددة؛ Collision تبحث عن أي زوج رسائل مختلفتين.</div>`],
+[43,"For a hash function with a 64-bit digest, use the birthday bound to estimate, as a power of 2, how many hashed inputs are needed before a collision becomes likely.","For an n-bit digest, a collision becomes likely after about 2^(n/2) inputs. With n = 64: 2^(64/2) = 2^32 inputs.",
+`هذه مسألة Birthday Bound. القاعدة تقول إن عدد المحاولات التقريبي الذي يجعل احتمال التصادم ملحوظًا هو 2^(n/2)، حيث n طول الـDigest بالبت.
+<h4>خطوات الحل</h4><ol class="steps"><li>طول الـDigest المعطى n=64 bits.</li><li>نطبق القانون: 2^(n/2).</li><li>نعوّض: 2^(64/2).</li><li>نحسب 64÷2=32.</li></ol>
+<div class="formula">2^(64/2) = 2^32</div>
+<b>الإجابة:</b> نحتاج تقريبًا 2^32 مدخلًا حتى يصبح حدوث Collision مرجحًا.
+<div class="note">في مسائل Birthday Bound اقسم طول الـDigest على 2، ثم اجعل الناتج أسًا للعدد 2.</div>`],
+[44,"State the digest lengths of MD5, SHA-1, and SHA-256, and say which of them is still considered secure.","MD5: 128 bits. SHA-1: 160 bits. SHA-256: 256 bits. MD5 and SHA-1 are broken (practical collisions have been found); SHA-256 is still considered secure.",
+`الأطوال المطلوبة:
+<ul><li>MD5 = 128 bits.</li><li>SHA-1 = 160 bits.</li><li>SHA-256 = 256 bits.</li></ul>
+وفقًا للإجابة الموجودة في بنك المراجعة، MD5 وSHA-1 لم يعودا آمنين بسبب وجود تصادمات عملية، بينما SHA-256 ما زال يُعتبر آمنًا.
+<div class="note">احفظ الرقم مع الاسم: MD5/128، SHA-1/160، SHA-256/256.</div>`],
+[45,"Why is a salt added to a password before it is hashed?","A salt is a unique random value added to each password before hashing. It makes identical passwords produce different stored hashes, and it defeats precomputed rainbow-table attacks.",
+`Salt قيمة عشوائية وفريدة تُضاف إلى كلمة المرور قبل حساب الـHash.
+<h4>لماذا نستخدمه؟</h4><ol class="steps"><li>لو مستخدمان اختارا كلمة المرور نفسها، فإن إضافة Salt مختلف لكل مستخدم تجعل الـHash المخزن مختلفًا.</li><li>هذا يمنع الاعتماد على جدول جاهز يربط كلمات المرور الشائعة بقيم Hash.</li><li>وبذلك يصعب استخدام Rainbow Tables لمطابقة الـHash مع كلمة المرور.</li></ol>
+<div class="formula">Hash(password + unique salt) → stored hash</div>
+<div class="note">الـSalt ليس كلمة مرور سرية بديلة؛ هو قيمة فريدة تُضاف قبل الـHash لتقوية تخزين كلمات المرور.</div>`],
+[46,"What is HMAC, and what does it provide?","HMAC is a keyed hash: it combines a hash function with a secret key in a nested construction. It provides message integrity and authentication, and it resists the length-extension attacks that affect naive keyed hashing.",
+`HMAC اختصار Hash-based Message Authentication Code. هو Hash يعتمد على مفتاح سري، حيث يجمع دالة Hash مع Secret Key في بناء متداخل.
+<h4>ماذا يوفّر؟</h4><ul><li><b>Integrity:</b> يساعد على التأكد من أن الرسالة لم يتم تعديلها.</li><li><b>Authentication:</b> يساعد المستقبل على التأكد أن الرسالة صادرة من طرف يمتلك المفتاح السري.</li></ul>
+كما أن بناء HMAC يقاوم Length-Extension Attacks التي قد تؤثر في طرق ساذجة لدمج المفتاح مع دالة Hash.
+<div class="note">Hash العادي لا يستخدم مفتاحًا في صورته الأساسية؛ HMAC يستخدم Secret Key ويضيف Authentication إلى جانب Integrity.</div>`],
+[47,"An organization wants the cost of a collision attack on its hash function to be at least 2^112 operations. Using the birthday bound, find the minimum digest length it needs.","A collision on an n-bit digest costs about 2^(n/2) operations. For 2^(n/2) ≥ 2^112: n/2 ≥ 112, so n ≥ 224 bits, e.g. SHA-224 or, more safely, SHA-256.",
+`هذه مسألة عكسية لقانون Birthday Bound. المطلوب أن تكون تكلفة التصادم على الأقل 2^112 عملية.
+<h4>الخطوة 1: اكتب القانون</h4><div class="formula">Collision cost ≈ 2^(n/2)</div>
+<h4>الخطوة 2: كوّن المتباينة حسب المطلوب</h4><div class="formula">2^(n/2) ≥ 2^112</div>
+<h4>الخطوة 3: بما أن الأساس متساوٍ (2)، نقارن الأسس</h4><div class="formula">n/2 ≥ 112</div>
+<h4>الخطوة 4: اضرب الطرفين في 2</h4><div class="formula">n ≥ 224 bits</div>
+<b>الإجابة:</b> أقل طول مطلوب هو 224-bit، ومثال البنك SHA-224، أو SHA-256 كخيار أكثر أمانًا.
+<div class="note">لو أعطاك قوة الهجوم 2^x، فطول الـDigest المطلوب للتصادم وفق Birthday Bound لا يقل عن 2x bits.</div>`],
+[48,"Differentiate between encryption and hashing.","Encryption is reversible with the correct key and protects confidentiality. Hashing is one-way, needs no key in its basic form, produces a fixed-length output, and is used for integrity checks and password storage.",
+`الفرق الأساسي هو إمكانية استرجاع البيانات:
+<ul><li><b>Encryption — التشفير:</b> عملية قابلة للعكس عند امتلاك المفتاح الصحيح؛ تحوّل Plaintext إلى Ciphertext لحماية السرية Confidentiality.</li><li><b>Hashing — التجزئة:</b> عملية أحادية الاتجاه في الاستخدام الأساسي؛ تنتج Digest ثابت الطول، ولا يوجد فك تشفير يعيد النص الأصلي. تستخدم في التحقق من السلامة وتخزين كلمات المرور.</li></ul>
+<h4>مثال مبسط</h4><div class="formula">Encryption: Plaintext + Key → Ciphertext → (key) → Plaintext<br>Hashing: Input → Digest (no normal reverse operation)</div>
+<div class="note">Encryption = reversible with key. Hashing = one-way. لا تقل إن Hashing هو نوع من التشفير القابل للفك.</div>`]
+]]
+];
+
+const esc = s => s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const root=document.getElementById('content');
+parts.forEach(([name,qs],partIndex)=>{
+ const section=document.createElement('section'); section.className='part topic-block';
+ const h=document.createElement('h2');h.className='part-head';
+ h.innerHTML=`<span class="part-number">${String(partIndex+1).padStart(2,'0')}</span><span class="part-name">${esc(name)}</span><span class="part-count">${qs.length} QUESTIONS</span>`;
+ section.appendChild(h);
+ qs.forEach(([n,q,a,e])=>{
+  const card=document.createElement('article');card.className='qcard';card.dataset.search=(n+' '+q+' '+a+' '+e.replace(/<[^>]*>/g,' ')).toLowerCase();
+  const top=document.createElement('div');top.className='qtop';top.setAttribute('role','button');top.setAttribute('tabindex','0');top.setAttribute('aria-expanded','false');top.setAttribute('aria-label',`Question ${n}: ${q}`);top.innerHTML=`<span class="num">Q${n}</span><span class="qtitle">${esc(q)}</span><span class="arrow" aria-hidden="true">⌄</span>`;
+  const body=document.createElement('div');body.className='body';
+  body.innerHTML=`<div class="english"><b>Question ${n}</b><br>${esc(q)}</div><div class="answer"><b>Model Answer — الإجابة النموذجية:</b><br><span dir="ltr" style="display:inline-block;text-align:left">${esc(a)}</span></div><div class="explain"><h4>الشرح التفصيلي وخطوات الفهم والحل</h4>${e}</div>`;
+  const toggleCard=()=>{const isOpen=card.classList.toggle('open');top.setAttribute('aria-expanded',String(isOpen));};
+  top.addEventListener('click',toggleCard);
+  top.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCard();}});
+  card.append(top,body);section.appendChild(card);
+ });
+ root.appendChild(section);
+});
+
+// Worked calculations: expanded, line-by-line walkthroughs for the calculation-heavy questions.
+const worked = {
+9: `<div class="solve-panel"><div class="solve-head">🧮 الحل العملي — Rail Fence بثلاثة أسطر</div><div class="solve-content">
+<div class="solve-step"><span class="step-no">1</span><div class="step-text"><b>اكتب المعطيات:</b> Plaintext = <b>MEETATDAWN</b>، وعدد Rails = 3. اتجاه الكتابة ينزل صفًا ثم يصعد صفًا، ويتكرر.</div></div>
+<table class="solve-table"><tr><th>موضع الحرف</th>${[1,2,3,4,5,6,7,8,9,10].map(x=>`<th>${x}</th>`).join('')}</tr><tr><th>الحرف</th>${'MEETATDAWN'.split('').map(x=>`<td class="ltr">${x}</td>`).join('')}</tr><tr><th>رقم السطر</th>${[1,2,3,2,1,2,3,2,1,2].map(x=>`<td>${x}</td>`).join('')}</tr></table>
+<div class="solve-step"><span class="step-no">2</span><div class="step-text">وزّع الحروف حسب رقم السطر: <b>السطر 1</b> يأخذ المواضع 1 و5 و9 = M A W. <b>السطر 2</b> يأخذ 2 و4 و6 و8 و10 = E T T A N. <b>السطر 3</b> يأخذ 3 و7 = E D.</div></div>
+<table class="solve-table"><tr><th>Rail</th><th>الحروف بالترتيب</th><th>الناتج</th></tr><tr><td>Rail 1</td><td class="ltr">M · A · W</td><td class="ltr">MAW</td></tr><tr><td>Rail 2</td><td class="ltr">E · T · T · A · N</td><td class="ltr">ETTAN</td></tr><tr><td>Rail 3</td><td class="ltr">E · D</td><td class="ltr">ED</td></tr></table>
+<div class="solve-step"><span class="step-no">3</span><div class="step-text">اقرأ الأسطر من الأول إلى الثالث، وليس بطريقة الزجزاج مرة أخرى: MAW ثم ETTAN ثم ED.</div></div><div class="solve-final">Ciphertext = <span dir="ltr">MAW + ETTAN + ED = MAWETTANED</span></div>
+<div class="solve-warning">خطأ شائع: قراءة الحروف بشكل متعرّج عند استخراج الناتج. التعرّج للكتابة فقط، أما قراءة Ciphertext فتكون سطرًا سطرًا.</div></div></div>`,
+10: `<div class="solve-panel"><div class="solve-head">🧮 الحل العملي — Caesar Cipher (Shift = 3)</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">رقّم الحروف بدءًا من A=0 إلى Z=25. لا تبدأ من 1 لأن القانون يستخدم هذا الترميز.</div></div><div class="formula">A=0, B=1, C=2, …, H=7, …, Z=25</div><div class="solve-step"><span class="step-no">2</span><div class="step-text">للتشفير استخدم <b>C=(P+3) mod 26</b>. أضف 3 إلى رقم كل حرف ثم حوّل الرقم إلى حرف.</div></div><table class="solve-table"><tr><th>الحرف الأصلي</th><th>P</th><th>P + 3</th><th>الحرف المشفّر</th></tr><tr><td>H</td><td>7</td><td>10</td><td>K</td></tr><tr><td>E</td><td>4</td><td>7</td><td>H</td></tr><tr><td>L</td><td>11</td><td>14</td><td>O</td></tr><tr><td>L</td><td>11</td><td>14</td><td>O</td></tr><tr><td>O</td><td>14</td><td>17</td><td>R</td></tr></table><div class="solve-final">Encryption: <span dir="ltr">HELLO → KHOOR</span></div><div class="solve-step"><span class="step-no">3</span><div class="step-text">لفك التشفير اعكس العملية: <b>P=(C−3) mod 26</b>. اطرح 3 من رقم كل حرف مشفّر.</div></div><table class="solve-table"><tr><th>المشفّر</th><th>رقمه</th><th>بعد طرح 3</th><th>الأصلي</th></tr><tr><td>K</td><td>10</td><td>7</td><td>H</td></tr><tr><td>H</td><td>7</td><td>4</td><td>E</td></tr><tr><td>O</td><td>14</td><td>11</td><td>L</td></tr><tr><td>O</td><td>14</td><td>11</td><td>L</td></tr><tr><td>R</td><td>17</td><td>14</td><td>O</td></tr></table><div class="solve-final">Decryption: <span dir="ltr">KHOOR → HELLO</span></div><div class="solve-warning">لو حصل تجاوز بعد Z أو قبل A، استخدم mod 26 لإرجاع الرقم إلى المجال من 0 إلى 25.</div></div></div>`,
+12: `<div class="solve-panel"><div class="solve-head">🧩 الحل العملي — Playfair (Rectangle Rule)</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">استخدم مربع المفتاح MONARCHY المعطى في السؤال، ثم حدّد إحداثيات الحرفين. الإحداثيات هنا (صف، عمود) بدءًا من 1.</div></div><table class="solve-table"><tr><th></th><th>عمود 1</th><th>عمود 2</th><th>عمود 3</th><th>عمود 4</th><th>عمود 5</th></tr><tr><th>صف 1</th><td>M</td><td>O</td><td>N</td><td>A</td><td>R</td></tr><tr><th>صف 2</th><td>C</td><td><b>H</b></td><td>Y</td><td><b>B</b></td><td>D</td></tr><tr><th>صف 3</th><td>E</td><td>F</td><td>G</td><td>I</td><td>K</td></tr><tr><th>صف 4</th><td>L</td><td><b>P</b></td><td>Q</td><td><b>S</b></td><td>T</td></tr><tr><th>صف 5</th><td>U</td><td>V</td><td>W</td><td>X</td><td>Z</td></tr></table><div class="solve-step"><span class="step-no">2</span><div class="step-text"><b>H</b> موقعه (صف 2، عمود 2)، و<b>S</b> موقعه (صف 4، عمود 4). لا يوجد صف مشترك ولا عمود مشترك؛ إذن نستخدم المستطيل.</div></div><div class="solve-step"><span class="step-no">3</span><div class="step-text">احتفظ بصف كل حرف وبدّل العمود إلى عمود الحرف الآخر: H يأخذ (صف 2، عمود 4) فيصبح B. وS يأخذ (صف 4، عمود 2) فيصبح P.</div></div><div class="solve-final">HS → BP — القاعدة المستخدمة: Rectangle Rule.</div><div class="solve-warning">في قاعدة المستطيل لا تبدّل الصفوف؛ بدّل العمود فقط مع الاحتفاظ بصف الحرف الأصلي.</div></div></div>`,
+18: `<div class="solve-panel"><div class="solve-head">🧮 الحل العملي — Stream Cipher باستخدام XOR</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">قسّم المسألة إلى بايتين: H مع أول Keystream، وI مع ثاني Keystream. قاعدة XOR: البتّان المتساويان يعطيان 0، والمختلفان يعطيان 1.</div></div><table class="solve-table"><tr><th>A</th><th>B</th><th>A XOR B</th></tr><tr><td class="ltr">0</td><td class="ltr">0</td><td class="ltr">0</td></tr><tr><td class="ltr">0</td><td class="ltr">1</td><td class="ltr">1</td></tr><tr><td class="ltr">1</td><td class="ltr">0</td><td class="ltr">1</td></tr><tr><td class="ltr">1</td><td class="ltr">1</td><td class="ltr">0</td></tr></table><div class="solve-step"><span class="step-no">2</span><div class="step-text">شفّر H: قارن كل عمود على حدة. 0⊕1=1، 1⊕0=1، 0⊕1=1، 0⊕1=1، 1⊕0=1، 0⊕0=0، 0⊕1=1، 0⊕1=1.</div></div><table class="solve-table"><tr><th>H</th><th>Keystream 1</th><th>الناتج</th></tr><tr><td class="ltr">01001000</td><td class="ltr">10110011</td><td class="ltr"><b>11111011</b></td></tr></table><div class="solve-step"><span class="step-no">3</span><div class="step-text">شفّر I بالطريقة نفسها، بت مقابل بت.</div></div><table class="solve-table"><tr><th>I</th><th>Keystream 2</th><th>الناتج</th></tr><tr><td class="ltr">01001001</td><td class="ltr">01010101</td><td class="ltr"><b>00011100</b></td></tr></table><div class="solve-final">Ciphertext = <span dir="ltr">11111011 00011100</span></div><div class="solve-step"><span class="step-no">4</span><div class="step-text">لفك التشفير لا نستخدم عملية عكس مختلفة؛ نعمل XOR مرة ثانية بالمفتاح نفسه، لأن (P XOR K) XOR K = P.</div></div><div class="formula">11111011 XOR 10110011 = 01001000 = H<br>00011100 XOR 01010101 = 01001001 = I</div><div class="solve-final">بعد Decryption نحصل مرة أخرى على HI.</div><div class="solve-warning">أهم نقطة: لا تجمع البتات ولا تضربها. طبّق جدول XOR على كل خانة في نفس الموضع.</div></div></div>`,
+20: `<div class="solve-panel"><div class="solve-head">🔎 الحل العملي — S-box Lookup</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">القيمة المدخلة 5. جدول S-box يعطي Output لكل Input من 0 إلى 15؛ نبحث عن قيمة Input رقم 5.</div></div><table class="solve-table"><tr><th>Input</th>${Array.from({length:16},(_,i)=>`<td>${i}</td>`).join('')}</tr><tr><th>Output</th>${[14,4,13,1,2,15,11,8,3,10,6,12,5,9,0,7].map((x,i)=>`<td style="${i===5?'background:#e5f5ed;font-weight:900':''}">${x}</td>`).join('')}</tr></table><div class="solve-step"><span class="step-no">2</span><div class="step-text">عند Input=5 نجد Output=15. حوّل 15 إلى ثنائي من أربع خانات: 15 = 8+4+2+1، أي 1111.</div></div><div class="solve-final">Ciphertext nibble = <span dir="ltr">1111</span></div><div class="solve-step"><span class="step-no">3</span><div class="step-text">للاسترجاع، ابحث عن 15 في صف Output، ثم اقرأ Input المقابل لها؛ ستجد 5. هذا ممكن لأن كل مخرج يظهر مرة واحدة.</div></div><div class="solve-final">Decrypted value = 5.</div></div></div>`,
+22: `<div class="solve-panel"><div class="solve-head">🧮 الحل العملي — مقارنة Key Spaces</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">عدد المفاتيح الممكنة لطول مفتاح n هو 2^n. إذن AES-128 فضاؤه 2^128 وDES ذو 56 bit فضاؤه 2^56.</div></div><table class="solve-table"><tr><th>الخوارزمية</th><th>طول المفتاح</th><th>عدد المفاتيح</th></tr><tr><td>AES-128</td><td>128 bits</td><td class="ltr">2^128</td></tr><tr><td>DES</td><td>56 bits</td><td class="ltr">2^56</td></tr></table><div class="solve-step"><span class="step-no">2</span><div class="step-text">المطلوب: كم مرة أكبر فضاء AES من فضاء DES؟ لذلك اقسم الأول على الثاني.</div></div><div class="formula">2^128 / 2^56</div><div class="solve-step"><span class="step-no">3</span><div class="step-text">عند قسمة قوتين لهما الأساس نفسه، نطرح الأسس: 128−56=72.</div></div><div class="solve-final">النسبة = <span dir="ltr">2^72 times</span>.</div><div class="solve-warning">تذكّر: قسمة قوى لها نفس الأساس تعني طرح الأسس، وليس قسمتها.</div></div></div>`,
+27: `<div class="solve-panel"><div class="solve-head">🧮 الحل العملي — AES ShiftRows</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">اكتب المصفوفة كما هي. التحريك دائري إلى اليسار، أي إن العناصر التي تخرج من اليسار تعود إلى يمين الصف.</div></div><table class="solve-table"><tr><th>الصف</th><th>قبل التحويل</th><th>عدد الخانات يسارًا</th><th>بعد التحويل</th></tr><tr><th>Row 0</th><td class="ltr">21 25 29 33</td><td>0</td><td class="ltr"><b>21 25 29 33</b></td></tr><tr><th>Row 1</th><td class="ltr">22 26 30 34</td><td>1</td><td class="ltr"><b>26 30 34 22</b></td></tr><tr><th>Row 2</th><td class="ltr">23 27 31 35</td><td>2</td><td class="ltr"><b>31 35 23 27</b></td></tr><tr><th>Row 3</th><td class="ltr">24 28 32 36</td><td>3</td><td class="ltr"><b>36 24 28 32</b></td></tr></table><div class="solve-step"><span class="step-no">2</span><div class="step-text">نفّذ كل صف منفصلًا: الصف الأول لا يتحرك، الثاني انقل أول عنصر للنهاية مرة، الثالث انقل أول عنصرين للنهاية، والرابع انقل أول ثلاثة عناصر للنهاية.</div></div><div class="solve-final">الناتج النهائي:<br><span dir="ltr">21 25 29 33<br>26 30 34 22<br>31 35 23 27<br>36 24 28 32</span></div><div class="solve-warning">لا تحرّك الأعمدة ولا تغيّر ترتيب العناصر داخل الصف إلا بإزاحة دائرية لليسار.</div></div></div>`,
+34: `<div class="solve-panel"><div class="solve-head">🧮 حل RSA بالتفصيل — p=5, q=11, e=7, M=2</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text"><b>المعطيات:</b> p=5 وq=11 عددان أوليان، والأس العام e=7، والرسالة M=2. ابدأ دائمًا بحساب n.</div></div><div class="formula">n = p × q = 5 × 11 = 55</div><div class="solve-step"><span class="step-no">2</span><div class="step-text">احسب Euler Totient لأننا سنستخدمه لإيجاد المفتاح الخاص d:</div></div><div class="formula">φ(n) = (p−1)(q−1) = 4 × 10 = 40</div><div class="solve-step"><span class="step-no">3</span><div class="step-text">تأكد أن e صالح: يجب أن يكون gcd(e,φ)=1. هنا gcd(7,40)=1، إذن يمكن إيجاد المعكوس.</div></div><div class="solve-step"><span class="step-no">4</span><div class="step-text">أوجد d بحيث 7d ≡ 1 (mod 40). استخدم Extended Euclidean Algorithm:</div></div><table class="solve-table"><tr><th>القسمة</th><th>المعادلة</th></tr><tr><td>1</td><td class="ltr">40 = 5×7 + 5</td></tr><tr><td>2</td><td class="ltr">7 = 1×5 + 2</td></tr><tr><td>3</td><td class="ltr">5 = 2×2 + 1</td></tr></table><p>نرجع بالتعويض العكسي:</p><div class="formula">1 = 5 − 2×2<br>= 5 − 2×(7−5)<br>= 3×5 − 2×7<br>= 3×(40−5×7) − 2×7<br>= 3×40 − 17×7</div><p>إذن −17×7 ≡ 1 (mod 40)، و−17 نضيف لها 40 فتصبح 23.</p><div class="solve-final">d = 23</div><div class="solve-step"><span class="step-no">5</span><div class="step-text">كوّن المفتاحين حسب الصيغة الموجودة في السؤال:</div></div><div class="formula">Public Key = (e,n) = (7,55)<br>Private Key = (d,n) = (23,55)</div><div class="solve-step"><span class="step-no">6</span><div class="step-text">شفّر الرسالة باستخدام C=M^e mod n:</div></div><div class="formula">C = 2^7 mod 55 = 128 mod 55<br>128 = 2×55 + 18</div><div class="solve-final">Ciphertext = 18</div><div class="solve-warning">ترتيب RSA المهم: n ثم φ(n) ثم فحص gcd ثم d (المعكوس الضربي) ثم المفاتيح ثم التشفير.</div></div></div>`,
+36: `<div class="solve-panel"><div class="solve-head">🧮 حل RSA بالتفصيل — p=3, q=11, e=3, M=4</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">احسب n وφ(n):</div></div><div class="formula">n = 3×11 = 33<br>φ(n) = (3−1)(11−1) = 2×10 = 20</div><div class="solve-step"><span class="step-no">2</span><div class="step-text">أوجد d من 3d ≡ 1 (mod 20). بالقسمة الإقليدية: 20=6×3+2، و3=1×2+1. إذن 1=3−(20−6×3)=7×3−20، وبالتالي d=7.</div></div><div class="solve-final">Private exponent d = 7</div><div class="solve-step"><span class="step-no">3</span><div class="step-text">التشفير: ارفع M للأس e ثم خذ باقي القسمة على n.</div></div><div class="formula">C = 4^3 mod 33 = 64 mod 33<br>64 = 1×33 + 31</div><div class="solve-final">Ciphertext = 31</div><div class="solve-step"><span class="step-no">4</span><div class="step-text">فك التشفير: M=C^d mod n = 31^7 mod 33. لتسهيل الأس الكبير، فكّك 7 إلى 4+2+1 واحسب القوى بالتدريج.</div></div><table class="solve-table"><tr><th>الحساب</th><th>الباقي mod 33</th></tr><tr><td class="ltr">31² = 961</td><td class="ltr">4</td></tr><tr><td class="ltr">31⁴ ≡ 4² = 16</td><td class="ltr">16</td></tr><tr><td class="ltr">31⁷ = 31⁴×31²×31</td><td class="ltr">16×4×31 = 1984</td></tr><tr><td class="ltr">1984 mod 33</td><td class="ltr"><b>4</b></td></tr></table><p>التحقق: 33×60=1980، والباقي 1984−1980=4.</p><div class="solve-final">Decrypted message = 4، إذن استرجعنا M الأصلية بنجاح.</div></div></div>`,
+37: `<div class="solve-panel"><div class="solve-head">🧮 حل Diffie-Hellman بالتفصيل — p=11, g=2</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">المعطيات: p=11 وg=2، سر Alice هو a=3 وسر Bob هو b=6. الأسرار a وb لا يتم إرسالها.</div></div><div class="solve-step"><span class="step-no">2</span><div class="step-text">Alice تحسب القيمة العامة A=g^a mod p:</div></div><div class="formula">A = 2³ mod 11 = 8</div><div class="solve-step"><span class="step-no">3</span><div class="step-text">Bob يحسب القيمة العامة B=g^b mod p:</div></div><div class="formula">B = 2⁶ mod 11 = 64 mod 11<br>64 = 5×11 + 9 → B=9</div><div class="solve-step"><span class="step-no">4</span><div class="step-text">Alice تستقبل B وتحسب السر باستخدام سرها a:</div></div><div class="formula">K(Alice) = B^a mod p = 9³ mod 11<br>9³ = 729 = 66×11 + 3</div><div class="solve-step"><span class="step-no">5</span><div class="step-text">Bob يستقبل A ويحسِب السر باستخدام b. استخدم التربيع لتسهيل الحساب:</div></div><div class="formula">8² = 64 mod 11 = 9<br>8⁴ ≡ 9² = 81 mod 11 = 4<br>8⁶ = 8⁴×8² ≡ 4×9 = 36 mod 11 = 3</div><div class="solve-final">A=8، B=9، K(Alice)=K(Bob)=3.</div><div class="solve-warning">التحقق الأساسي في Diffie-Hellman: الطرفان يجب أن يصلا لنفس K رغم استخدام كل واحد سره الخاص والقيمة العامة للطرف الآخر.</div></div></div>`,
+40: `<div class="solve-panel"><div class="solve-head">🧮 حل Diffie-Hellman بالتفصيل — p=23, g=5</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">المعطيات: p=23، g=5، a=6، b=15. استخدم Modular Exponentiation: احسب مربعات الأساس وخذ باقي القسمة كل مرة.</div></div><div class="solve-step"><span class="step-no">2</span><div class="step-text">احسب A=5⁶ mod 23. نحتاج 5² و5⁴ ثم نضربهما:</div></div><div class="formula">5² = 25 mod 23 = 2<br>5⁴ ≡ 2² = 4<br>5⁶ = 5⁴×5² ≡ 4×2 = 8</div><div class="solve-final">A = 8</div><div class="solve-step"><span class="step-no">3</span><div class="step-text">احسب B=5¹⁵ mod 23. فكك 15 إلى 8+4+2+1:</div></div><table class="solve-table"><tr><th>القوة</th><th>الحساب</th><th>الباقي mod 23</th></tr><tr><td>5¹</td><td class="ltr">5</td><td>5</td></tr><tr><td>5²</td><td class="ltr">25</td><td>2</td></tr><tr><td>5⁴</td><td class="ltr">2²</td><td>4</td></tr><tr><td>5⁸</td><td class="ltr">4²=16</td><td>16</td></tr></table><p>إذن 5¹⁵ ≡ 5⁸×5⁴×5²×5 ≡ 16×4×2×5. بالتتابع: 16×4=64≡18، ثم 18×2=36≡13، ثم 13×5=65≡19 (mod 23).</p><div class="solve-final">B = 19</div><div class="solve-step"><span class="step-no">4</span><div class="step-text">Alice تحسب K=19⁶ mod 23. احسب المربعات:</div></div><div class="formula">19² = 361 mod 23 = 16<br>19⁴ ≡ 16² = 256 mod 23 = 3<br>19⁶ ≡ 19⁴×19² ≡ 3×16 = 48 mod 23 = 2</div><div class="solve-step"><span class="step-no">5</span><div class="step-text">Bob يحسب K=8¹⁵ mod 23، وفكك 15=8+4+2+1:</div></div><div class="formula">8² = 64 mod 23 = 18<br>8⁴ ≡ 18² = 324 mod 23 = 2<br>8⁸ ≡ 2² = 4<br>8¹⁵ ≡ 8⁸×8⁴×8²×8<br>≡ 4×2×18×8 ≡ 2 (mod 23)</div><div class="solve-final">A=8، B=19، والسر المشترك K=2 عند Alice وعند Bob.</div><div class="solve-warning">في الأسس الكبيرة لا تحسب الرقم الضخم كاملًا. اختصر الباقي بعد كل عملية ضرب لتبقى الأرقام صغيرة.</div></div></div>`,
+43: `<div class="solve-panel"><div class="solve-head">🧮 الحل العملي — Birthday Bound لDigest بطول 64 bit</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">المعطى n=64 bit، والمطلوب عدد المدخلات التقريبي الذي يجعل احتمال Collision كبيرًا.</div></div><div class="solve-step"><span class="step-no">2</span><div class="step-text">استخدم قانون Birthday Bound: عدد المدخلات ≈ 2^(n/2)، وليس 2^n.</div></div><div class="formula">2^(n/2) = 2^(64/2)</div><div class="solve-step"><span class="step-no">3</span><div class="step-text">احسب ما داخل الأس أولًا: 64÷2=32.</div></div><div class="solve-final">عدد المدخلات التقريبي = 2³².</div><div class="solve-warning">السبب في القسمة على 2 هو أن التصادم يبحث عن زوج من المدخلات لهما نفس الـDigest؛ لذلك يظهر تأثير Birthday Paradox.</div></div></div>`,
+47: `<div class="solve-panel"><div class="solve-head">🧮 الحل العملي — إيجاد أقل Digest Length من تكلفة Collision</div><div class="solve-content"><div class="solve-step"><span class="step-no">1</span><div class="step-text">المطلوب أن تكون تكلفة هجوم التصادم على الأقل 2¹¹² عملية. طول الـDigest مجهول، سمّه n.</div></div><div class="solve-step"><span class="step-no">2</span><div class="step-text">قانون Birthday Bound لتكلفة التصادم هو تقريبًا 2^(n/2).</div></div><div class="formula">2^(n/2) ≥ 2^112</div><div class="solve-step"><span class="step-no">3</span><div class="step-text">الأساس في الطرفين هو 2؛ لذلك نقارن الأسس:</div></div><div class="formula">n/2 ≥ 112</div><div class="solve-step"><span class="step-no">4</span><div class="step-text">اضرب طرفي المتباينة في 2 لإلغاء المقام:</div></div><div class="formula">n ≥ 112 × 2 = 224</div><div class="solve-final">أقل Digest Length مطلوب = 224 bits. ومن أمثلة البنك SHA-224، وذكر أيضًا SHA-256 كاختيار أكثر أمانًا.</div><div class="solve-warning">قاعدة مختصرة: إذا أردت تكلفة تصادم 2^x، فاختر Digest بطول لا يقل عن 2x bits.</div></div></div>`
+};
+for (const [number, html] of Object.entries(worked)) {
+ const card = [...document.querySelectorAll('.qcard')].find(c => c.querySelector('.num')?.textContent.trim() === `Q${number}`);
+ if (card) card.querySelector('.explain')?.insertAdjacentHTML('beforeend', html);
+}
+
+function toggleAll(open){
+ document.querySelectorAll('.qcard:not([hidden])').forEach(c=>{
+  c.classList.toggle('open',open);
+  const trigger=c.querySelector('.qtop');
+  if(trigger)trigger.setAttribute('aria-expanded',String(open));
+ });
+}
+const searchInput=document.getElementById('search');
+const clearSearchButton=document.getElementById('clear-search');
+const searchStatus=document.getElementById('search-status');
+const searchCounter=document.getElementById('search-count');
+const totalStudyQuestions=[...document.querySelectorAll('.qcard')].length;
+const normalizeSearchText=value=>value.toLocaleLowerCase().normalize('NFKD').replace(/[\u064B-\u065F\u0670]/g,'').replace(/ـ/g,'').trim();
+function updateQuestionSearch(){
+ const term=normalizeSearchText(searchInput.value);
+ let visible=0;
+ document.querySelectorAll('.qcard').forEach(card=>{
+  const show=!term||normalizeSearchText(card.dataset.search).includes(term);
+  card.hidden=!show;
+  if(show)visible++;
+ });
+ document.querySelectorAll('.part').forEach(part=>{
+  const hasVisible=[...part.querySelectorAll('.qcard')].some(card=>!card.hidden);
+  part.hidden=!hasVisible;
+ });
+ document.getElementById('empty').style.display=visible?'none':'block';
+ clearSearchButton.hidden=!searchInput.value.length;
+ if(searchCounter)searchCounter.textContent=`${visible} / ${totalStudyQuestions} QUESTIONS`;
+ if(searchStatus)searchStatus.textContent=term?`${visible} matching question${visible===1?'':'s'} found`:`Showing all ${visible} questions`;
+}
+searchInput.addEventListener('input',updateQuestionSearch);
+clearSearchButton.addEventListener('click',()=>{searchInput.value='';updateQuestionSearch();searchInput.focus();});
+updateQuestionSearch();
+
+// Multiple-choice quiz: 15 questions distributed across all six parts.
+const mcData = [
+{q:'Which statement best describes a security mechanism in the X.800 architecture?',o:['An action that compromises information security','A function that defines a security objective','A technique that implements a security service','The probability and impact of a security incident'],a:2,e:'A security mechanism is the practical technique used to implement a security service. Examples include encipherment, digital signatures and access-control lists.'},
+{q:'Which part of the CIA triad is primarily targeted by a denial-of-service (DoS) attack?',o:['Confidentiality','Integrity','Availability','Non-repudiation'],a:2,e:'A DoS attack prevents legitimate users from accessing a system or service. This is an availability failure.'},
+{q:'Which of the following is a passive security attack?',o:['Modifying a message in transit','Flooding a server with requests','Eavesdropping on unencrypted Wi-Fi traffic','Impersonating an authorized user'],a:2,e:'A passive attack monitors communication without changing it. Eavesdropping is a typical example.'},
+{q:'What makes a vulnerability a zero-day vulnerability?',o:['It has already been patched','The vendor is unaware of it when exploitation begins and no patch is available','It can only be used in replay attacks','It lasts for exactly one day'],a:1,e:'A zero-day vulnerability is unknown to the software vendor when attackers begin exploiting it, so no corrective patch is available at that time.'},
+{q:'What is the Caesar-cipher encryption of HELLO with a shift of 3?',o:['KHOOR','JGNNQ','OLSSV','KHPPS'],a:0,e:'Shift each letter three positions forward: H→K, E→H, L→O, L→O and O→R. The result is KHOOR.'},
+{q:'In Playfair encryption, which rule applies when two letters share neither a row nor a column?',o:['Same-row rule','Same-column rule','Rectangle rule','XOR rule'],a:2,e:'The rectangle rule applies. Each letter is replaced by the letter in its own row and the other letter’s column.'},
+{q:'Which condition is required for a one-time pad to achieve perfect secrecy?',o:['The key must be reused','The key must be shorter than the message','The key must be truly random, at least as long as the message, and used only once','The key must be publicly available'],a:2,e:'The key must be truly random, at least as long as the message, used only once, and shared secretly.'},
+{q:'Which operation is used to encrypt plaintext bits in the stream-cipher example?',o:['Integer addition','XOR with a keystream','Multiplication modulo 26','Alphabetical sorting'],a:1,e:'The plaintext bits are XORed with the keystream. Applying XOR with the same keystream again recovers the plaintext.'},
+{q:'How many rounds does AES-192 use?',o:['10','12','14','16'],a:1,e:'AES-128 uses 10 rounds, AES-192 uses 12 rounds, and AES-256 uses 14 rounds.'},
+{q:'What is the main weakness of ECB mode?',o:['It requires an IV for every byte','Identical plaintext blocks produce identical ciphertext blocks','It does not use an encryption algorithm','It requires a public/private key pair'],a:1,e:'ECB encrypts each block independently. Equal plaintext blocks therefore produce equal ciphertext blocks, which can reveal patterns.'},
+{q:'In RSA, if p = 5 and q = 11, what is the value of φ(n)?',o:['20','40','55','60'],a:1,e:'For two distinct primes, φ(n) = (p−1)(q−1) = 4 × 10 = 40.'},
+{q:'What is the primary purpose of Diffie–Hellman key exchange?',o:['To encrypt application messages directly','To establish a shared secret over a public channel','To calculate a message digest','To hide a device IP address'],a:1,e:'Diffie–Hellman allows two parties to derive the same shared secret over a public channel. It does not itself encrypt application messages.'},
+{q:'An unauthenticated Diffie–Hellman exchange is vulnerable to which attack?',o:['Birthday attack','Man-in-the-middle attack','Frequency analysis','A transposition attack'],a:1,e:'An attacker can replace the exchanged public values and establish one secret with each participant, relaying the traffic between them.'},
+{q:'For a 64-bit hash digest, approximately how many inputs make a collision likely according to the birthday bound?',o:['2^16','2^32','2^64','2^128'],a:1,e:'The birthday bound is approximately 2^(n/2). For n = 64, this is 2^32 inputs.'},
+{q:'What does HMAC provide when used with a secret key?',o:['Confidentiality only','Message integrity and authentication','Compression and encryption','Public-key distribution'],a:1,e:'HMAC combines a hash function with a secret key. It provides message integrity and authentication.'}
+];
+const mcRoot=document.getElementById('mc-questions');
+mcData.forEach((item,i)=>{
+ const card=document.createElement('article');card.className='mc-card';card.dataset.index=i;
+ const title=document.createElement('div');title.className='mc-title';title.innerHTML=`<span class="question-index">QUESTION ${String(i+1).padStart(2,'0')} / 15</span><span>${item.q}</span>`;card.appendChild(title);
+ item.o.forEach((option,j)=>{const label=document.createElement('label');label.className='mc-option';label.innerHTML=`<input type="radio" name="mc-${i}" value="${j}"><span class="option-letter">${String.fromCharCode(65+j)}</span><span class="option-text">${option}</span>`;card.appendChild(label)});
+ const feedback=document.createElement('div');feedback.className='mc-feedback';feedback.id=`mc-feedback-${i}`;card.appendChild(feedback);mcRoot.appendChild(card);
+});
+document.getElementById('mc-submit').addEventListener('click',()=>{
+ let score=0,answered=0;
+ mcData.forEach((item,i)=>{const card=mcRoot.children[i],chosen=card.querySelector(`input[name="mc-${i}"]:checked`),fb=card.querySelector('.mc-feedback');card.querySelectorAll('.mc-option').forEach((lab,j)=>{lab.classList.remove('correct','wrong');if(j===item.a)lab.classList.add('correct');if(chosen&&Number(chosen.value)===j&&j!==item.a)lab.classList.add('wrong')});if(chosen){answered++;if(Number(chosen.value)===item.a)score++;}fb.className='mc-feedback show '+(chosen&&Number(chosen.value)===item.a?'feedback-good':'feedback-bad');fb.innerHTML=`<b>${chosen&&Number(chosen.value)===item.a?'Correct answer ✓':'Incorrect answer ✗'}</b><br>Correct answer: <b>${String.fromCharCode(65+item.a)}. ${item.o[item.a]}</b><br>${item.e}`;});
+ const result=document.getElementById('mc-result');result.className='result-box show';result.innerHTML=`<div class="result-heading">Your Assessment Result</div><div class="result-score">${score} <small>/ 15</small></div><div class="progress-track"><div class="progress-fill" style="width:${score/15*100}%"></div></div><div>You answered ${answered} of 15 questions. ${answered<15?'Unanswered questions were marked incorrect.':''}</div><b>${score>=13?'Excellent performance.':score>=11?'Very good work.':score>=8?'Good start. Review the explanations and try again.':'Review the study notes and retake the assessment.'}</b>`;
+ result.scrollIntoView({behavior:'smooth',block:'center'});
+});
+document.getElementById('mc-reset').addEventListener('click',()=>{mcRoot.querySelectorAll('input').forEach(x=>x.checked=false);mcRoot.querySelectorAll('.mc-option').forEach(x=>x.classList.remove('correct','wrong'));mcRoot.querySelectorAll('.mc-feedback').forEach(x=>{x.className='mc-feedback';x.innerHTML=''});const r=document.getElementById('mc-result');r.className='result-box';r.innerHTML='';});
+
+// Essay quiz with explicit rubric checks. This is a keyword/rubric evaluator, not semantic AI grading.
+const essayData=[
+{id:1,q:'Define the three components of the CIA triad and give one practical example of each.',rubric:[['Confidentiality: only authorized users can access information',['confidentiality','authorized users','authorized access','only authorized']],['Integrity: data must not be changed without authorization',['integrity','unauthorized modification','unauthorized changes','altered without authorization']],['Availability: systems remain accessible when needed',['availability','accessible when needed','available when needed']],['A confidentiality example',['encrypt','encryption','student grades','only staff can read']],['An integrity example',['bank transfer amount','cannot be changed','tampering with data']],['An availability example',['portal stays online','service remains available','registration portal']]],hint:'Structure the answer around confidentiality, integrity and availability. Define each property and attach a distinct example.'},
+{id:2,q:'Differentiate between a security attack, a security service and a security mechanism in the X.800 architecture.',rubric:[['Security attack: an action that compromises information security',['attack compromises','compromises security','unauthorized action','eavesdropping']],['Security service: a function that improves security or counters attacks',['service improves security','counters attacks','confidentiality service','authentication service']],['Security mechanism: a technique that implements a service',['mechanism implements','technique that implements','encipherment','digital signatures','access-control lists']],['A clear distinction among the three terms',['attack','service','mechanism']]],hint:'Explain the three levels in order: the harmful action, the protection function, and the practical technique used to provide that function.'},
+{id:3,q:'Compare passive attacks and active attacks. Include one example and one defensive consideration for each.',rubric:[['Passive attacks observe or monitor without changing data',['passive','observe','monitor','without changing','without modifying']],['A passive-attack example',['eavesdropping','traffic analysis','monitoring wifi']],['Active attacks modify, inject or disrupt data or services',['active','modify','inject','disrupt','replay','denial of service']],['An active-attack example',['masquerade','replay','message modification','denial of service','dos']],['Passive defense includes encryption or prevention of disclosure',['encryption','prevent disclosure','confidentiality']],['Active defense focuses on prevention, detection or recovery',['detection','recovery','prevent active attacks']]],hint:'State the observation-versus-interference distinction, then give examples and defensive approaches.'},
+{id:4,q:'Encrypt HELLO using a Caesar cipher with a shift of 3, then explain how to decrypt the result.',rubric:[['Correct encryption rule C = (P + 3) mod 26',['c = (p + 3) mod 26','p+3','shift of 3']],['H maps to K and E maps to H',['h to k','h→k','e to h','e→h']],['L maps to O and O maps to R',['l to o','l→o','o to r','o→r']],['Correct ciphertext KHOOR',['khoor']],['Correct decryption rule P = (C − 3) mod 26',['p = (c - 3) mod 26','c-3','subtract 3']],['Decryption recovers HELLO',['hello','recovers the plaintext','original plaintext']]],hint:'Show the encryption formula, map each letter, write KHOOR, then reverse the shift by subtracting 3.'},
+{id:5,q:'Encrypt the bytes for HI with the given stream-cipher keystream, and explain how decryption recovers the plaintext.',rubric:[['Encryption uses XOR between plaintext and keystream',['xor','exclusive or']],['H: 01001000 XOR 10110011 = 11111011',['01001000','10110011','11111011']],['I: 01001001 XOR 01010101 = 00011100',['01001001','01010101','00011100']],['Correct ciphertext is 11111011 00011100',['11111011 00011100','1111101100011100']],['Applying XOR with the same keystream recovers the original bytes',['same keystream','xor again','01001000','01001001','recovers hi']]],hint:'Show both 8-bit XOR calculations separately. Then state that XOR with the same keystream restores the original bytes.'},
+{id:6,q:'For RSA with p = 5, q = 11, e = 7 and M = 2, calculate n, φ(n), d, both keys and the ciphertext.',rubric:[['n = 55',['n = 55','n=55']],['φ(n) = 40',['φ(n) = 40','phi(n) = 40','phi = 40']],['d = 23, satisfying 7d ≡ 1 (mod 40)',['d = 23','d=23','7d','mod 40']],['Public key is (7, 55)',['public key','(7, 55)','(7,55)']],['Private key is (23, 55)',['private key','(23, 55)','(23,55)']],['Ciphertext is C = 2^7 mod 55 = 18',['2^7','mod 55','ciphertext','= 18','18']]],hint:'Follow the full RSA sequence: n, Euler totient, modular inverse d, public/private key pairs, and encryption.'},
+{id:7,q:'In Diffie–Hellman with p = 11, g = 2, a = 3 and b = 6, calculate A, B and the shared secret K for both parties.',rubric:[['Alice public value A = 8',['a = 8','a=8','2^3 mod 11']],['Bob public value B = 9',['b = 9','b=9','2^6 mod 11']],['Alice computes K = B^a mod p = 3',['9^3','k = 3','k=3']],['Bob computes K = A^b mod p = 3',['8^6','same shared secret','both parties']],['Both parties obtain the same shared secret',['same shared secret','same key','both obtain','same value']]],hint:'Calculate A and B first. Then use the other party’s public value with each participant’s own private exponent.'},
+{id:8,q:'Define a cryptographic hash function and explain its three main security properties.',rubric:[['Maps arbitrary-length input to a fixed-length digest',['any length','arbitrary length','fixed-length','fixed length','digest']],['Preimage resistance',['preimage resistance','preimage']],['Second-preimage resistance',['second-preimage resistance','second preimage']],['Collision resistance',['collision resistance']],['Explain that finding the relevant input or collision should be computationally infeasible',['computationally infeasible','difficult to find','infeasible','cannot feasibly find']]],hint:'Define the input/output behavior, then distinguish preimage, second-preimage and collision resistance.'},
+{id:9,q:'Explain the weakness of ECB mode, how CBC addresses it, and the role of the initialization vector (IV).',rubric:[['ECB encrypts blocks independently',['ecb','independently','separate blocks']],['Equal plaintext blocks produce equal ciphertext blocks and reveal patterns',['identical plaintext','identical ciphertext','same plaintext blocks','patterns']],['CBC XORs each plaintext block with the previous ciphertext block',['cbc','xor','previous ciphertext block']],['The first CBC block is combined with an IV',['first block','iv','initialization vector']],['A random IV makes repeated encryption of the same message produce different ciphertext',['random iv','different ciphertext','same message','different each time']]],hint:'Describe the pattern leakage in ECB, the chaining operation in CBC, and how IV is used for the first block.'},
+{id:10,q:'Differentiate between encryption and hashing, including reversibility and their main security uses.',rubric:[['Encryption is reversible with the correct key',['encryption','reversible','decrypt','decryption']],['Encryption protects confidentiality',['confidentiality','confidential']],['Hashing is one-way in its basic form',['hashing','one-way','one way','cannot be reversed']],['Hashing produces a fixed-length digest',['fixed-length','fixed length','digest']],['Hashing is used for integrity checks or password storage',['integrity','password storage','passwords','integrity checks']]],hint:'Contrast reversible encryption with key-based decryption against one-way hashing and its digest-based uses.'},{id:11,q:'Compare DES and AES in terms of block size, key size and number of rounds.',rubric:[['DES block size is 64 bits',['des block size is 64','des block size: 64','64-bit block']],['AES block size is 128 bits',['aes block size is 128','aes block size: 128','128-bit block']],['DES effective key size is 56 bits',['56 bits','56-bit key']],['AES supports 128-, 192- and 256-bit keys',['128','192','256','key sizes']],['DES uses 16 rounds while AES uses 10, 12 or 14 rounds',['16 rounds','10 rounds','12 rounds','14 rounds']],],hint:'Compare the three requested categories separately: block size, key size, and rounds. Keep DES and AES values distinct.'},
+{id:12,q:'Explain the Feistel structure used in DES and describe what happens in one round.',rubric:[['The data block is divided into left and right halves',['left half','right half','split into two']],['The new left half equals the previous right half',['l(i) = r','left equals right','left half equals']],['The new right half combines the old left half with F of the old right half and the round key',['xor','function f','round key','right half']],['DES uses 16 rounds',['16 rounds','sixteen rounds']],['Decryption uses the same structure with round keys reversed',['reverse order','keys in reverse','same structure']]],hint:'Describe the L/R split, both round updates, the 16 rounds, and the reverse round-key order used for decryption.'},
+{id:13,q:'Differentiate symmetric and asymmetric cryptography, then explain why a hybrid system is useful.',rubric:[['Symmetric cryptography uses one shared secret key',['symmetric','same key','shared secret key']],['Symmetric cryptography is fast',['fast','high speed']],['Asymmetric cryptography uses a public/private key pair',['asymmetric','public key','private key','key pair']],['Asymmetric cryptography is slower or helps establish/distribute a key',['slower','key distribution','establish a session key']],['A hybrid system uses asymmetric cryptography to establish a session key and symmetric cryptography to protect data',['hybrid','session key','aes','symmetric cipher','asymmetric']]],hint:'Explain the key model and trade-off of each method, then connect them: asymmetric key establishment followed by fast symmetric data encryption.'},
+{id:14,q:'List the five security services defined by the X.800 architecture and briefly describe their purpose.',rubric:[['Authentication verifies an identity or message source',['authentication','identity','source']],['Access control restricts resource use to authorized entities',['access control','authorized','permissions']],['Data confidentiality prevents unauthorized disclosure',['confidentiality','disclosure','unauthorized users']],['Data integrity protects against unauthorized modification',['integrity','modification','alteration']],['Non-repudiation provides evidence against denial of an action',['non-repudiation','non repudiation','cannot deny','evidence']]],hint:'Include all five services: authentication, access control, data confidentiality, data integrity and non-repudiation. Add a short purpose for each.'},
+{id:15,q:'Explain the three requirements of a secure cryptographic hash: preimage resistance, second-preimage resistance and collision resistance.',rubric:[['Preimage resistance makes it infeasible to find an input from a given digest',['preimage resistance','preimage','given digest']],['Second-preimage resistance makes it infeasible to find another input matching a specific message digest',['second-preimage','second preimage','specific message','another input']],['Collision resistance makes it infeasible to find any two different inputs with the same digest',['collision resistance','two different inputs','same digest','two messages']],['The digest has a fixed output length',['fixed length','fixed-length','digest']],['Hashing is designed to be one-way and computationally difficult to reverse',['one-way','one way','cannot be reversed','computationally infeasible']]],hint:'The key distinction is what is fixed in each property: a digest, a particular message, or any pair of messages.'}
+];
+function normalizeForRubric(s){return (s||'').toLowerCase().normalize('NFKC').replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/[ـ]/g,'').replace(/[.,،:;!?؟(){}\[\]<>"'`=]/g,' ').replace(/\s+/g,' ').trim();}
+const essayRoot=document.getElementById('essay-questions');
+essayData.forEach((item,i)=>{
+ const card=document.createElement('article');card.className='essay-card';card.dataset.essayId=item.id;
+ const title=document.createElement('div');title.className='essay-title';title.innerHTML=`<span class=\"question-index\">WRITTEN QUESTION ${String(i+1).padStart(2,'0')} / 15</span><span>${item.q}</span>`;card.appendChild(title);
+ const ta=document.createElement('textarea');ta.id=`essay-answer-${item.id}`;ta.placeholder='Write your answer in English. Include definitions, formulas and intermediate steps where needed.';ta.setAttribute('aria-label',`Answer to written question ${i+1}`);ta.setAttribute('dir','ltr');ta.addEventListener('input',()=>{delete item.lastScore;const f=card.querySelector('.essay-feedback');f.className='essay-feedback';f.innerHTML='';});card.appendChild(ta);
+ const buttons=document.createElement('div');buttons.className='quiz-actions';const submit=document.createElement('button');submit.className='btn-primary';submit.textContent='Submit & Check Answer';submit.addEventListener('click',()=>gradeEssay(item,card));buttons.appendChild(submit);card.appendChild(buttons);
+ const fb=document.createElement('div');fb.className='essay-feedback';fb.id=`essay-feedback-${item.id}`;card.appendChild(fb);essayRoot.appendChild(card);
+});
+function gradeEssay(item,card){
+ const text=normalizeForRubric(card.querySelector('textarea').value);const checks=item.rubric.map(([label,terms])=>({label,hit:terms.some(term=>text.includes(normalizeForRubric(term)))}));const got=checks.filter(x=>x.hit).length,total=checks.length,pct=Math.round(got/total*100);const status=pct>=75?'Strong response ✓':pct>=50?'Partially complete — review the missing points':'Needs improvement ✗';const cls=pct>=75?'feedback-good':pct>=50?'feedback-partial':'feedback-bad';
+ const feedback=card.querySelector('.essay-feedback');feedback.className=`essay-feedback show ${cls}`;feedback.innerHTML=`<b>${status}</b><br><span class="result-score" style="font-size:23px">${got}/${total}</span> rubric points · ${pct}%<div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div><b>Marking breakdown</b><ul class="rubric-list">${checks.map(x=>`<li class="${x.hit?'hit':'miss'}">${x.hit?'✓ Detected: ':'✗ Not clearly detected: '}${x.label}</li>`).join('')}</ul><b>Improvement tip:</b> ${item.hint}<br><small>Automated keyword/rubric feedback — not semantic AI marking. Review the model explanation if you used different wording.</small>`;
+ item.lastScore=pct;item.lastAnswered=!!text;feedback.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+document.getElementById('essay-total-btn').addEventListener('click',()=>{
+ let answered=0,sum=0;essayData.forEach((item,i)=>{const card=essayRoot.children[i];if(card.querySelector('textarea').value.trim()){answered++;if(typeof item.lastScore==='number')sum+=item.lastScore;else{gradeEssay(item,card);sum+=item.lastScore;}}});
+ const box=document.getElementById('essay-total');box.className='result-box show';if(!answered){box.innerHTML='Enter at least one response before calculating your score.';return;}const avg=Math.round(sum/answered);box.innerHTML=`<div class="result-heading">Your Written Assessment Summary</div><div class="result-score">${avg}%</div><div class="progress-track"><div class="progress-fill" style="width:${avg}%"></div></div><div>${answered} of 15 responses were included. Blank responses were excluded from the average.</div>`;box.scrollIntoView({behavior:'smooth',block:'center'});
+});
+document.getElementById('essay-reset').addEventListener('click',()=>{essayRoot.querySelectorAll('textarea').forEach(t=>t.value='');essayRoot.querySelectorAll('.essay-feedback').forEach(f=>{f.className='essay-feedback';f.innerHTML=''});essayData.forEach(x=>{delete x.lastScore;delete x.lastAnswered});const b=document.getElementById('essay-total');b.className='result-box';b.innerHTML='';});
+
+</script>
+
+<script>
+(function(){
+  const progress=document.createElement('div');progress.id='page-progress';document.body.appendChild(progress);
+  const up=document.createElement('button');up.id='back-to-top';up.type='button';up.setAttribute('aria-label','Back to top');up.textContent='↑';document.body.appendChild(up);
+  up.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const updateScroll=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%';up.classList.toggle('visible',window.scrollY>500)};
+  window.addEventListener('scroll',updateScroll,{passive:true});updateScroll();
+  if(!reduce&&'IntersectionObserver' in window){document.body.classList.add('reveal-ready');const targets=[...document.querySelectorAll('.overview-grid,.learning-strip,.intro,.study-toolbar,.part,.section-shell,.footer')];targets.forEach((el,i)=>{el.classList.add('reveal-on-scroll');el.style.transitionDelay=(i%3)*70+'ms'});const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');io.unobserve(entry.target)}}),{threshold:.08});targets.forEach(el=>io.observe(el));}
+  const mcRoot=document.getElementById('mc-questions');const label=document.getElementById('mc-progress-label');const fill=document.getElementById('mc-progress-fill');
+  function updateMCProgress(){if(!mcRoot||!label||!fill)return;const count=mcRoot.querySelectorAll('input[type=radio]:checked').length;label.textContent=`${count} / 15 answered`;fill.style.width=(count/15*100)+'%'}
+  if(mcRoot){mcRoot.addEventListener('change',updateMCProgress);updateMCProgress();document.getElementById('mc-reset')?.addEventListener('click',()=>setTimeout(updateMCProgress,0));}
+  // Scroll-aware nav state for study and assessment sections.
+  const links=[...document.querySelectorAll('.navinner a[href^="#"]')];const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if('IntersectionObserver' in window){const navIO=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-25% 0px -65% 0px'});sections.forEach(sec=>navIO.observe(sec));}
+})();
+</script>
+
+</body></html>
